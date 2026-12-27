@@ -68,9 +68,16 @@
     var w = container.clientWidth || window.innerWidth;
     var h = container.clientHeight || 560;
 
+    function computeMapZ(cw, ch) {
+      // Archipelago width ~22 units; vertical FOV = 36deg -> halfTan = tan(18deg) = 0.3249
+      var aspect = Math.max(0.35, cw / Math.max(1, ch));
+      var zByW = (22.5 / 0.9) / (2 * 0.3249 * aspect);
+      return Math.max(19.2, zByW);
+    }
+
     var scene = new THREE.Scene();
-    var camera = new THREE.PerspectiveCamera(36, w / h, 0.5, 100);
-    camera.position.set(0, -1.2, 19.2);
+    var camera = new THREE.PerspectiveCamera(36, w / h, 0.5, 160);
+    camera.position.set(0, -1.2, computeMapZ(w, h));
     camera.lookAt(0, -0.9, 0);
 
     var renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
@@ -177,6 +184,7 @@
       var nw = container.clientWidth || window.innerWidth;
       var nh = container.clientHeight || 560;
       camera.aspect = nw / nh;
+      camera.position.z = computeMapZ(nw, nh);
       camera.updateProjectionMatrix();
       renderer.setSize(nw, nh);
     }

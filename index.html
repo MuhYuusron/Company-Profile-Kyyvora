@@ -1539,7 +1539,8 @@ button{background:none;border:0;padding:0;cursor:pointer;text-align:left}
         const hSpan = Math.max(1, hr.height - innerHeight);
         const hp = Math.min(1, Math.max(0, -hr.top / hSpan));
         const hMax = Math.max(0, hasilTrack.scrollWidth - hasilTrack.parentElement.clientWidth);
-        hasilTrack.style.transform = `translate3d(${-hp * hMax}px,0,0)`;
+        // Reverse direction on mobile: Katalog & Proyek glides LEFT -> RIGHT
+        hasilTrack.style.transform = `translate3d(${(hp - 1) * hMax}px,0,0)`;
         const idx = Math.min(5, Math.max(1, Math.round(hp * 4) + 1));
         const hc = document.getElementById('hasilCount');
         const hprog = document.getElementById('hasilProg');
