@@ -345,8 +345,31 @@
       return Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
     }
 
+    var raycaster = new THREE.Raycaster();
+    var pointerNDC = new THREE.Vector2();
+
+    function isPointOverPhone(clientX, clientY) {
+      var rect = renderer.domElement.getBoundingClientRect();
+      if (!rect.width || !rect.height) return false;
+      pointerNDC.x = ((clientX - rect.left) / rect.width) * 2 - 1;
+      pointerNDC.y = -((clientY - rect.top) / rect.height) * 2 + 1;
+      raycaster.setFromCamera(pointerNDC, camera);
+      return raycaster.intersectObjects(phoneGroup.children, false).length > 0;
+    }
+
+    function isPointerOverPhone(e) {
+      return isPointOverPhone(e.clientX, e.clientY);
+    }
+
     function onDown(e) {
-      activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      // Check if touch/click started ON the 3D phone; if outside, let page scroll freely!
+      var hitPhone = isPointerOverPhone(e);
+      if (!hitPhone && activePointers.size === 0) {
+        return;
+      }
+      if (hitPhone || activePointers.size > 0) {
+        activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      }
       if (activePointers.size === 2) {
         dragging = false;
         lastPinchDist = getPinchDist();
@@ -390,18 +413,6 @@
         container.style.cursor = 'grab';
       }
     }
-    var raycaster = new THREE.Raycaster();
-    var pointerNDC = new THREE.Vector2();
-
-    function isPointerOverPhone(e) {
-      var rect = container.getBoundingClientRect();
-      if (!rect.width || !rect.height) return false;
-      pointerNDC.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
-      pointerNDC.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
-      raycaster.setFromCamera(pointerNDC, camera);
-      return raycaster.intersectObjects(phoneGroup.children, false).length > 0;
-    }
-
     function onWheel(e) {
       // Only zoom when cursor is directly over the 3D phone; outside the phone, scroll page normally!
       if (!isPointerOverPhone(e)) return;
@@ -409,9 +420,17 @@
       tgtZ = Math.max(255, Math.min(Math.max(620, baseFitZ * 1.45), tgtZ + e.deltaY * 0.35));
     }
 
+    function onTouchMove(e) {
+      // Prevent native page scroll ONLY when interacting directly with the 3D phone (drag or pinch)
+      if (dragging || activePointers.size >= 2) {
+        e.preventDefault();
+      }
+    }
+
     container.style.cursor = 'grab';
-    container.style.touchAction = 'none';
+    container.style.touchAction = 'pan-y';
     container.addEventListener('pointerdown', onDown);
+    container.addEventListener('touchmove', onTouchMove, { passive: false });
     window.addEventListener('pointermove', onMove);
     window.addEventListener('pointerup', onUp);
     window.addEventListener('pointercancel', onUp);
@@ -523,6 +542,7 @@
       destroy: function () {
         cancelAnimationFrame(rafId);
         if (ro) ro.disconnect();
+        container.removeEventListener('touchmove', onTouchMove);
         window.removeEventListener('resize', onResize);
         window.removeEventListener('pointermove', onMove);
         window.removeEventListener('pointerup', onUp);
