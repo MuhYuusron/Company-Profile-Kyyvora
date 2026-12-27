@@ -153,7 +153,8 @@
 
     var baseFitZ = computeFitZ(width, height);
     var scene = new THREE.Scene();
-    var camera = new THREE.PerspectiveCamera(28, width / height, 10, 2500);
+    // Larger near plane (60) maximizes mobile 16-bit depth-buffer precision to eliminate Z-fighting flicker
+    var camera = new THREE.PerspectiveCamera(28, width / height, 60, 2200);
     camera.position.set(0, 0, baseFitZ);
 
     var renderer = new THREE.WebGLRenderer({
@@ -254,13 +255,13 @@
           vtex.colorSpace = THREE.SRGBColorSpace;
           vtex.minFilter = THREE.LinearFilter;
           vtex.magFilter = THREE.LinearFilter;
-          screenMat = new THREE.MeshPhysicalMaterial({
-            color: 0x050507,
-            emissive: 0xffffff,
-            emissiveMap: vtex,
-            roughness: 0.25,
-            metalness: 0.0,
-            specularIntensity: 0.06
+          // MeshBasicMaterial + polygonOffset = consistent true video colors, ZERO tilted flicker / Z-fighting
+          screenMat = new THREE.MeshBasicMaterial({
+            map: vtex,
+            toneMapped: false,
+            polygonOffset: true,
+            polygonOffsetFactor: -4,
+            polygonOffsetUnits: -4
           });
         } else {
           screenMat = new THREE.MeshPhysicalMaterial({
@@ -271,6 +272,10 @@
           });
         }
         screenMesh = new THREE.Mesh(geo, screenMat);
+        screenMesh.renderOrder = 2;
+        if (useWebGLVideo) {
+          screenMesh.position.z = 0.22;
+        }
         phoneGroup.add(screenMesh);
         return;
       }
@@ -332,12 +337,13 @@
     }
 
     // Orbit state (radians)
-    var rotX = options.initRotX != null ? options.initRotX : -0.06;
+    var rotX = options.initRotX != null ? options.initRotX : -0.05;
     var rotY = options.initRotY != null ? options.initRotY : -0.22;
     var tgtX = rotX;
     var tgtY = rotY;
     var camZ = baseFitZ;
     var tgtZ = baseFitZ;
+    var lerpRate = 0.1;
     var dragging = false;
     var lastPX = 0, lastPY = 0;
     var activePointers = new Map();
@@ -380,6 +386,7 @@
         return;
       }
       dragging = true;
+      lerpRate = 0.1;
       lastPX = e.clientX;
       lastPY = e.clientY;
       container.style.cursor = 'grabbing';
@@ -483,9 +490,9 @@
       syncSize(false);
       var t = (performance.now() - startTime) * 0.001;
 
-      rotX += (tgtX - rotX) * 0.1;
-      rotY += (tgtY - rotY) * 0.1;
-      camZ += (tgtZ - camZ) * 0.1;
+      rotX += (tgtX - rotX) * lerpRate;
+      rotY += (tgtY - rotY) * lerpRate;
+      camZ += (tgtZ - camZ) * lerpRate;
 
       camera.position.set(0, 0, camZ);
       phoneGroup.rotation.order = 'YXZ';
@@ -545,10 +552,18 @@
     animate();
 
     return {
-      setView: function (rxDeg, ryDeg, zDist) {
+      setView: function (rxDeg, ryDeg, zDist, smoothRate) {
+        lerpRate = smoothRate != null ? smoothRate : 0.1;
         tgtX = rxDeg * Math.PI / 180;
         tgtY = ryDeg * Math.PI / 180;
         if (zDist != null) tgtZ = Math.max(baseFitZ, zDist);
+      },
+      resetCenter: function () {
+        // Slowly glide back to centered upright view without snapping
+        lerpRate = 0.032;
+        tgtX = 0;
+        tgtY = 0;
+        tgtZ = baseFitZ;
       },
       destroy: function () {
         cancelAnimationFrame(rafId);
