@@ -70,8 +70,8 @@
 
     var scene = new THREE.Scene();
     var camera = new THREE.PerspectiveCamera(36, w / h, 0.5, 100);
-    camera.position.set(0, -1.2, 16.5);
-    camera.lookAt(0, -0.3, 0);
+    camera.position.set(0, -1.2, 19.2);
+    camera.lookAt(0, -0.9, 0);
 
     var renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
@@ -197,10 +197,10 @@
       if (!visible) return;
       var t = (performance.now() - start) * 0.001;
 
-      // Calm steady pose (no distracting cursor tilt); subtle beacon pulses only
+      // Calm steady pose positioned slightly lower to frame the entire archipelago
       mapGroup.rotation.x = -0.32;
       mapGroup.rotation.y = 0;
-      mapGroup.position.y = Math.sin(t * 0.5) * 0.06;
+      mapGroup.position.y = -1.15 + Math.sin(t * 0.5) * 0.05;
 
       // Pulse city beacon rings
       for (var r = 0; r < rings.length; r++) {
