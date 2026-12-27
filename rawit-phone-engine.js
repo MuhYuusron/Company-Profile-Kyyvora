@@ -298,7 +298,8 @@
       overlayEl.style.cssText =
         'position:absolute;top:0;left:0;transform-origin:0 0;z-index:4;pointer-events:none;' +
         'overflow:hidden;border-radius:51px;background:#050507;' +
-        'box-shadow:inset 0 0 0 2.5px #050507;will-change:transform,opacity;';
+        'box-shadow:inset 0 0 0 2.5px #050507;will-change:transform;' +
+        'backface-visibility:hidden;-webkit-backface-visibility:hidden;contain:paint layout;';
       // Size in logical px matching exact Rawit 1 curved screen (R/W = 0.1708 -> 51.3px at 300px)
       var ovW = 300;
       var ovH = Math.round(ovW * ((screenBounds.max.y - screenBounds.min.y) / (screenBounds.max.x - screenBounds.min.x)));
@@ -307,7 +308,10 @@
       overlayEl.dataset.w = ovW;
       overlayEl.dataset.h = ovH;
 
-      videoEl.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;border-radius:50px;';
+      videoEl.style.cssText =
+        'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;' +
+        'border-radius:50px;transform:translateZ(0);-webkit-transform:translateZ(0);' +
+        'backface-visibility:hidden;-webkit-backface-visibility:hidden;';
       overlayEl.appendChild(videoEl);
 
       // Dynamic Island sized & positioned accurately inside curved top bezel
@@ -471,6 +475,8 @@
 
     var startTime = performance.now();
     var rafId = 0;
+    var lastMat = '';
+    var lastOverlayVis = true;
 
     function animate() {
       rafId = requestAnimationFrame(animate);
@@ -497,7 +503,7 @@
         toCam.subVectors(camera.position, vCenter).normalize();
         var facing = nFront.dot(toCam);
 
-        if (facing > 0.08) {
+        if (facing > 0.04) {
           var cw = renderer.domElement.clientWidth || container.clientWidth;
           var ch = renderer.domElement.clientHeight || container.clientHeight;
           var sx0 = screenBounds.min.x, sx1 = screenBounds.max.x;
@@ -520,12 +526,17 @@
             [[0, 0], [ovW, 0], [ovW, ovH], [0, ovH]],
             [pTL, pTR, pBR, pBL]
           );
-          if (mat) {
+          if (mat && mat !== lastMat) {
+            lastMat = mat;
             overlayEl.style.transform = mat;
-            overlayEl.style.opacity = String(Math.min(1, (facing - 0.08) * 5));
-            overlayEl.style.visibility = 'visible';
           }
-        } else {
+          if (!lastOverlayVis) {
+            lastOverlayVis = true;
+            overlayEl.style.visibility = 'visible';
+            overlayEl.style.opacity = '1';
+          }
+        } else if (lastOverlayVis) {
+          lastOverlayVis = false;
           overlayEl.style.opacity = '0';
           overlayEl.style.visibility = 'hidden';
         }
