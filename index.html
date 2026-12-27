@@ -677,8 +677,10 @@ button{background:none;border:0;padding:0;cursor:pointer;text-align:left}
 .faq-list details[open] summary::after{transform:rotate(45deg)}
 .faq-list details p{color:var(--t2);margin-top:12px;max-width:64ch;font-size:.9688rem}
 
-/* Section: Contact & WhatsApp Order Form (.kontak) */
-.kontak{padding-block:var(--jarak);background:var(--hitam);border-top:1px solid var(--garis)}
+/* Section: Contact & WhatsApp Order Form (.kontak) with 3D Indonesia map background */
+.kontak{position:relative;overflow:hidden;padding-block:var(--jarak);background:var(--hitam);border-top:1px solid var(--garis)}
+.kontak-map-bg{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.92}
+.kontak>.kepala,.kontak>.kontak-grid{position:relative;z-index:1}
 .kontak-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:start}
 .kontak-cards{display:grid;gap:14px}
 .kcard{
@@ -1171,6 +1173,7 @@ button{background:none;border:0;padding:0;cursor:pointer;text-align:left}
 
   <!-- CONTACT & WHATSAPP ORDER FORM (.kontak) -->
   <section class="kontak wadah" id="kontak">
+    <div class="kontak-map-bg" id="indoMapBg" aria-hidden="true"></div>
     <div class="kepala">
       <div>
         <h2>Siap wujudkan proyekmu?</h2>
@@ -1286,6 +1289,7 @@ button{background:none;border:0;padding:0;cursor:pointer;text-align:left}
 <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
 <script src="kv-3d-engine.js"></script>
 <script src="rawit-phone-engine.js"></script>
+<script src="indonesia-map-3d.js"></script>
 <script>
 (function(){
   const root = document.documentElement;
@@ -1370,6 +1374,12 @@ button{background:none;border:0;padding:0;cursor:pointer;text-align:left}
     RawitPhone3D.mount(putarStageEl, inviteVideo, { initRotX: -0.05, initRotY: -0.22 })
       .then(ctrl => { rawitPhone = ctrl; })
       .catch(err => console.error('RawitPhone3D error:', err));
+  }
+
+  // 3) Contact (#indoMapBg) = Animated 3D dot-matrix map of Indonesia (dark & light mode)
+  const indoMapEl = document.getElementById('indoMapBg');
+  if(window.IndonesiaMap3D && indoMapEl){
+    IndonesiaMap3D.mount(indoMapEl);
   }
 
   const muteBtn = document.getElementById('vidMuteBtn');
