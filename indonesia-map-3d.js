@@ -83,20 +83,7 @@
     mapGroup.rotation.x = -0.38;
     scene.add(mapGroup);
 
-    // Subtle longitude/latitude grid plane behind map
-    var gridMat = new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.05 });
-    var gridGeo = new THREE.BufferGeometry();
-    var gVerts = [];
-    for (var gx = -13; gx <= 13; gx += 1.6) {
-      gVerts.push(gx, -6.5, -0.25, gx, 5.5, -0.25);
-    }
-    for (var gy = -6.5; gy <= 5.5; gy += 1.5) {
-      gVerts.push(-13, gy, -0.25, 13, gy, -0.25);
-    }
-    gridGeo.setAttribute('position', new THREE.Float32BufferAttribute(gVerts, 3));
-    mapGroup.add(new THREE.LineSegments(gridGeo, gridMat));
-
-    // Build crisp 3D dot-matrix particles for Indonesia's islands
+    // Build crisp 3D dot-matrix particles for Indonesia's islands (no ugly background grid)
     var dotPositions = [];
     var dotBaseZ = [];
     var step = 0.62;
@@ -175,12 +162,10 @@
     function applyTheme() {
       var dark = isDark();
       dotMat.color.setHex(dark ? 0xe4dfe6 : 0x4b3b40);
-      dotMat.opacity = dark ? 0.46 : 0.38;
-      gridMat.color.setHex(dark ? 0xffffff : 0x24161a);
-      gridMat.opacity = dark ? 0.055 : 0.08;
+      dotMat.opacity = dark ? 0.52 : 0.42;
       beaconMat.color.setHex(dark ? 0xff4d6d : 0x8a1628);
       arcMat.color.setHex(dark ? 0xe0485e : 0x8a1628);
-      arcMat.opacity = dark ? 0.58 : 0.48;
+      arcMat.opacity = dark ? 0.62 : 0.5;
     }
     applyTheme();
 
