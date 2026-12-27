@@ -70,7 +70,7 @@
 
     var scene = new THREE.Scene();
     var camera = new THREE.PerspectiveCamera(36, w / h, 0.5, 100);
-    camera.position.set(0, -1.6, 20.5);
+    camera.position.set(0, -1.2, 16.5);
     camera.lookAt(0, -0.3, 0);
 
     var renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
@@ -86,7 +86,7 @@
     // Build crisp 3D dot-matrix particles for Indonesia's islands (no ugly background grid)
     var dotPositions = [];
     var dotBaseZ = [];
-    var step = 0.62;
+    var step = 0.5;
     for (var lon = 94.5; lon <= 141.6; lon += step) {
       for (var lat = -11.0; lat <= 6.2; lat += step) {
         var hit = false;
@@ -106,9 +106,9 @@
     dotGeo.setAttribute('position', new THREE.Float32BufferAttribute(dotPositions, 3));
     var dotMat = new THREE.PointsMaterial({
       color: 0xffffff,
-      size: 0.24,
+      size: 0.34,
       transparent: true,
-      opacity: 0.5,
+      opacity: 0.78,
       sizeAttenuation: true
     });
     var dots = new THREE.Points(dotGeo, dotMat);
@@ -161,27 +161,17 @@
 
     function applyTheme() {
       var dark = isDark();
-      dotMat.color.setHex(dark ? 0xe4dfe6 : 0x4b3b40);
-      dotMat.opacity = dark ? 0.52 : 0.42;
+      dotMat.color.setHex(dark ? 0xf2e8ed : 0x5c1826);
+      dotMat.opacity = dark ? 0.78 : 0.62;
       beaconMat.color.setHex(dark ? 0xff4d6d : 0x8a1628);
       arcMat.color.setHex(dark ? 0xe0485e : 0x8a1628);
-      arcMat.opacity = dark ? 0.62 : 0.5;
+      arcMat.opacity = dark ? 0.75 : 0.6;
     }
     applyTheme();
 
     // Watch data-tema changes cleanly
     var mo = typeof MutationObserver !== 'undefined' ? new MutationObserver(applyTheme) : null;
     if (mo) mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-tema'] });
-
-    // Gentle mouse parallax tilt
-    var tgtRX = -0.38, tgtRY = 0;
-    function onMove(e) {
-      var nx = (e.clientX / Math.max(1, window.innerWidth)) * 2 - 1;
-      var ny = (e.clientY / Math.max(1, window.innerHeight)) * 2 - 1;
-      tgtRY = nx * 0.16;
-      tgtRX = -0.38 + ny * 0.08;
-    }
-    window.addEventListener('pointermove', onMove, { passive: true });
 
     function onResize() {
       var nw = container.clientWidth || window.innerWidth;
@@ -207,25 +197,18 @@
       if (!visible) return;
       var t = (performance.now() - start) * 0.001;
 
-      // Subtle breathing sway + mouse parallax
-      mapGroup.rotation.x += (tgtRX + Math.sin(t * 0.45) * 0.03 - mapGroup.rotation.x) * 0.05;
-      mapGroup.rotation.y += (tgtRY + Math.sin(t * 0.35) * 0.06 - mapGroup.rotation.y) * 0.05;
-      mapGroup.position.y = Math.sin(t * 0.6) * 0.14;
-
-      // Gentle holographic wave across island dots
-      for (var i = 0; i < dotBaseZ.length; i++) {
-        var x = posAttr.getX(i);
-        posAttr.setZ(i, dotBaseZ[i] + Math.sin(t * 1.3 + x * 0.45) * 0.09);
-      }
-      posAttr.needsUpdate = true;
+      // Calm steady pose (no distracting cursor tilt); subtle beacon pulses only
+      mapGroup.rotation.x = -0.32;
+      mapGroup.rotation.y = 0;
+      mapGroup.position.y = Math.sin(t * 0.5) * 0.06;
 
       // Pulse city beacon rings
       for (var r = 0; r < rings.length; r++) {
         var rg = rings[r];
-        var p = ((t * (rg.userData.isHQ ? 0.95 : 0.6) + rg.userData.phase) % 1);
+        var p = ((t * (rg.userData.isHQ ? 0.85 : 0.55) + rg.userData.phase) % 1);
         var sc = 1 + p * (rg.userData.isHQ ? 3.2 : 2.1);
         rg.scale.set(sc, sc, 1);
-        rg.material.opacity = (1 - p) * (rg.userData.isHQ ? 0.85 : 0.48);
+        rg.material.opacity = (1 - p) * (rg.userData.isHQ ? 0.9 : 0.52);
       }
 
       renderer.render(scene, camera);
@@ -237,7 +220,6 @@
         cancelAnimationFrame(rafId);
         if (mo) mo.disconnect();
         if (io) io.disconnect();
-        window.removeEventListener('pointermove', onMove);
         window.removeEventListener('resize', onResize);
         renderer.dispose();
       }
