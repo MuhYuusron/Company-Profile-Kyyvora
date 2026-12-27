@@ -1,0 +1,1596 @@
+<!doctype html>
+<html lang="id" data-tema="gelap">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyyvora — Undangan Digital &amp; Pembuatan Website</title>
+<meta name="description" content="Kyyvora menyediakan jasa undangan digital interaktif dan pembuatan website profesional dengan pratinjau 3D. Hubungi kami lewat WhatsApp & Instagram @kyyymuhh.">
+<meta name="theme-color" content="#090909">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>(function(d){d.classList.add('gerak');try{localStorage.setItem('kv_tema','gelap');d.dataset.tema='gelap'}catch(e){}})(document.documentElement)</script>
+<style>
+:root{
+  --hitam:#090909;
+  --arang:#131313;
+  --k1b:#1b1b1b;
+  --k2a:#2a2a2a;
+  --k3d:#3d3d3d;
+  --abu:#9b9b9b;
+  --terang:#dcdcdc;
+  --t2:#c6c6c6;
+  --putih:#fff;
+  --merah:#8a1628;
+  --merah-kecil:#a8243b;
+  --garis:rgb(255 255 255 / .16);
+  --l17:rgb(255 255 255 / .17);
+  --dasar:#000;
+  --tepi:clamp(20px,4.2vw,76px);
+  --jarak:clamp(80px,8vw,148px);
+  --celah:clamp(12px,1.4vw,22px);
+  --potong:clamp(26px,3vw,48px);
+  --halus:cubic-bezier(.2,.8,.2,1);
+  --sudut:polygon(0 0,100% 0,100% calc(100% - var(--potong)),calc(100% - var(--potong)) 100%,0 100%);
+  --tk-amplop:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-60 -42 120 84'%3E%3Cstyle%3E*{vector-effect:non-scaling-stroke}%3C/style%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.22'%3E%3Crect x='-48' y='-28' width='96' height='56' rx='1'/%3E%3Cpath d='M-48 -28L0 6L48 -28'/%3E%3Cpath d='M-48 28L-14 0M48 28L14 0'/%3E%3Ccircle cx='0' cy='6' r='8'/%3E%3Ccircle cx='0' cy='6' r='5.5'/%3E%3Cpath d='M0 -38V38M-56 0H56' stroke-dasharray='7 3 2 3'/%3E%3Cpath d='M-48 34H48M-48 32v4M48 32v4'/%3E%3C/g%3E%3C/svg%3E");
+  --tk-web:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-64 -44 128 88'%3E%3Cstyle%3E*{vector-effect:non-scaling-stroke}%3C/style%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.2'%3E%3Crect x='-52' y='-32' width='104' height='64' rx='1.5'/%3E%3Cline x1='-52' y1='-20' x2='52' y2='-20'/%3E%3Ccircle cx='-44' cy='-26' r='2'/%3E%3Ccircle cx='-37' cy='-26' r='2'/%3E%3Ccircle cx='-30' cy='-26' r='2'/%3E%3Crect x='-44' y='-12' width='52' height='34'/%3E%3Crect x='14' y='-12' width='30' height='14'/%3E%3Crect x='14' y='6' width='30' height='16'/%3E%3Cpath d='M0 -40V40M-60 0H60' stroke-dasharray='7 3 2 3'/%3E%3C/g%3E%3C/svg%3E");
+}
+[data-tema="terang"]{
+  --hitam:#f3f2f0;
+  --arang:#fff;
+  --k1b:#fff;
+  --k2a:#e4e2df;
+  --k3d:#c4c1bd;
+  --abu:#6a6865;
+  --terang:#3b3a39;
+  --t2:#53514f;
+  --putih:#0d0d0d;
+  --merah-kecil:#9c1d33;
+  --garis:rgb(0 0 0 / .17);
+  --l17:rgb(0 0 0 / .13);
+  --dasar:#e9e7e3;
+}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0}
+::selection{background:var(--merah);color:#fff}
+html{background:var(--hitam);-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;padding:0;background:var(--hitam);color:var(--putih);font:400 1.0625rem/1.6 'Saira',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+main{margin:0;padding:0;display:block}
+svg[hidden],[hidden]{display:none!important}
+img{display:block;width:100%;height:100%;object-fit:cover;color:transparent;background:#1a1a1a}
+a{color:inherit}
+ul,ol{list-style:none;padding:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.wadah{padding-inline:var(--tepi)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* Signature slanted button (.tombol) */
+.tombol{
+  --serat:repeating-linear-gradient(105.4deg,rgb(9 9 9 / .085) 0 1.5px,transparent 1.5px 8px);
+  --ujung:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 104 58' preserveAspectRatio='none'%3E%3Cpath d='M20 0h4L8 58H4zM31 0h8L23 58h-8zM46 0h58v58H30z' fill='%23090909'/%3E%3Cpath d='M58 18h7l8 11-8 11h-7l8-11z' fill='%23fff'/%3E%3Cpath d='M71 18h7l8 11-8 11h-7l8-11z' fill='%23fff' fill-opacity='.45'/%3E%3C/svg%3E");
+  --ujung-putih:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 104 58' preserveAspectRatio='none'%3E%3Cpath d='M20 0h4L8 58H4zM31 0h8L23 58h-8zM46 0h58v58H30z' fill='%23fff'/%3E%3Cpath d='M58 18h7l8 11-8 11h-7l8-11z' fill='%23090909'/%3E%3Cpath d='M71 18h7l8 11-8 11h-7l8-11z' fill='%23090909' fill-opacity='.45'/%3E%3C/svg%3E");
+  position:relative;isolation:isolate;display:inline-flex;align-items:center;
+  min-height:58px;padding:0 112px 0 32px;font-weight:600;text-decoration:none;white-space:nowrap;
+  color:#090909;
+  background:var(--ujung) 100% 0 / 100px 100% no-repeat,var(--serat),#fff;
+  clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%);
+  transition:color .35s;
+}
+.tombol::before{
+  content:"";position:absolute;inset:0;z-index:-1;translate:-101% 0;transition:translate .55s var(--halus);
+  background:var(--ujung-putih) 100% 0 / 100px 100% no-repeat,repeating-linear-gradient(105.4deg,rgb(255 255 255 / .13) 0 1.5px,transparent 1.5px 8px),var(--merah);
+}
+.tombol.gelap{
+  color:#fff;
+  background:var(--ujung-putih) 100% 0 / 100px 100% no-repeat,repeating-linear-gradient(105.4deg,rgb(255 255 255 / .12) 0 1.5px,transparent 1.5px 8px),#2a2a2a;
+}
+.tombol.gelap::before{
+  background:var(--ujung) 100% 0 / 100px 100% no-repeat,var(--serat),#fff;
+}
+.tombol.merah{
+  color:#fff;
+  background:var(--ujung-putih) 100% 0 / 100px 100% no-repeat,repeating-linear-gradient(105.4deg,rgb(255 255 255 / .13) 0 1.5px,transparent 1.5px 8px),var(--merah);
+}
+.tombol.merah::before{
+  background:var(--ujung) 100% 0 / 100px 100% no-repeat,var(--serat),#fff;
+}
+@media(hover:hover){
+  .tombol:hover{color:#fff}
+  .tombol:hover::before{translate:0 0}
+  .tombol.gelap:hover,.tombol.merah:hover{color:#090909}
+}
+
+.deret{display:flex;gap:4px}
+.deret i{display:block;width:15px;height:26px;background:var(--l17);clip-path:polygon(7px 0,100% 0,calc(100% - 7px) 100%,0 100%)}
+.deret .on{background:var(--putih)}
+.sorot .deret .on{background:var(--merah-kecil)}
+
+/* Shared section heading (.kepala) */
+.kepala{display:grid;grid-template-columns:1fr;gap:14px;align-items:end;margin-bottom:clamp(34px,4vw,58px)}
+.kepala h2{font-size:clamp(2.2rem,4.4vw,4.6rem);line-height:1.01;letter-spacing:-.04em;font-weight:700}
+.kepala p{color:var(--t2);font-size:1rem}
+.kicker{
+  display:inline-flex;align-items:center;gap:10px;font-size:.9063rem;font-weight:600;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--merah-kecil);margin-bottom:12px;
+}
+.kicker::before{content:"";width:22px;height:2px;background:var(--merah-kecil)}
+
+/* Header (.kop) — clean solid single-color navbar */
+.kop{
+  position:fixed;inset:0 0 auto;z-index:30;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px;
+  padding-inline:var(--tepi);
+  background:#090909;
+  color:#fff;
+  border-bottom:1px solid rgb(255 255 255 / .1);
+  transition:translate .45s var(--halus),box-shadow .35s;
+}
+.kop.padat{background:#090909;border-color:rgb(255 255 255 / .14);box-shadow:0 8px 28px rgb(0 0 0 / .45)}
+[data-tema="terang"] .kop,
+[data-tema="terang"] .kop.padat{background:#090909;color:#fff;border-color:rgb(255 255 255 / .12)}
+.kop.sembunyi{translate:0 -100%}
+.nama{display:inline-flex;align-items:center;gap:10px;font-size:1.35rem;font-weight:700;letter-spacing:-.04em;text-decoration:none;flex-shrink:0;color:#fff}
+.nama svg{width:28px;height:25px;fill:#fff}
+.kop nav{display:flex;align-items:center;gap:clamp(14px,2vw,28px);margin-inline:auto}
+.kop nav a{position:relative;text-decoration:none;font-weight:500;padding:6px 2px;font-size:.9rem;color:#e4e4e4;transition:color .2s}
+.kop nav a:hover{color:#fff}
+.kop nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--merah-kecil);scale:0 1;transform-origin:0 50%;transition:scale .35s var(--halus)}
+.kop nav a:hover::after{scale:1}
+.kop-kanan{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.tema{
+  width:68px;height:34px;border-radius:99px;
+  background:#1c1c1e;border:1px solid rgb(255 255 255 / .2);
+  display:flex;align-items:center;justify-content:space-between;padding:0 8px;position:relative;
+}
+.tema i{
+  position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;
+  background:#fff;transition:transform .35s var(--halus);transform:translateX(34px);
+}
+.tema svg{width:14px;height:14px;position:relative;z-index:1;stroke:#090909;fill:none;stroke-width:2}
+.tema svg:first-of-type{stroke:#bbb}
+[data-tema="terang"] .tema{background:#1c1c1e;border-color:rgb(255 255 255 / .2)}
+[data-tema="terang"] .tema i{background:#fff;transform:translateX(0)}
+[data-tema="terang"] .tema svg:first-of-type{stroke:#090909}
+[data-tema="terang"] .tema svg:last-of-type{stroke:#bbb}
+.kop .nav-cta{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:9px 18px;border-radius:99px;font-size:.875rem;font-weight:700;text-decoration:none;
+  background:#fff;color:#090909;transition:background .25s,color .25s,transform .25s;
+}
+.kop .nav-cta::before{content:"";width:7px;height:7px;border-radius:50%;background:#16a34a}
+.kop .nav-cta:hover{background:var(--merah);color:#fff;transform:translateY(-1px)}
+
+/* Hero (.muka) */
+.muka{
+  position:relative;height:100vh;height:max(580px,100svh);
+  overflow:hidden;background:#090909;color:#fff;
+  --lebar:28vw;--kanan:8vw;--bawah:100%;--lereng:calc(max(580px,100svh) * .275);
+}
+.jauh{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(60% 70% at 72% 45%,rgb(138 22 40 / .38),transparent 65%),
+    linear-gradient(120deg,rgb(9 9 9 / .88) 25%,rgb(16 10 12 / .72) 70%,rgb(32 8 13 / .76)),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=75") center / cover no-repeat;
+}
+.jauh::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgb(9 9 9 / .92) 28%,rgb(18 6 9 / .58) 70%,rgb(42 8 15 / .46)),linear-gradient(transparent 66%,#090909);
+}
+.jendela{
+  position:absolute;inset:0;z-index:1;
+  clip-path:polygon(calc(100% - var(--kanan) - var(--lebar)) 0,calc(100% - var(--kanan)) 0,calc(100% - var(--kanan) - var(--lereng)) var(--bawah),calc(100% - var(--kanan) - var(--lebar) - var(--lereng)) var(--bawah));
+  background:
+    linear-gradient(155deg,rgb(138 22 40 / .36) 0%,rgb(18 11 14 / .78) 46%,rgb(10 9 11 / .88) 100%),
+    repeating-linear-gradient(0deg,rgb(255 255 255 / .045) 0 1px,transparent 1px 32px),
+    repeating-linear-gradient(90deg,rgb(255 255 255 / .045) 0 1px,transparent 1px 32px),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80") center / cover no-repeat;
+}
+.bidang i{
+  position:absolute;z-index:1;top:0;bottom:0;right:var(--kanan);
+  width:calc(var(--lebar) + var(--lereng));
+  clip-path:polygon(var(--lereng) 0,100% 0,calc(100% - var(--lereng)) 100%,0 100%);
+}
+.bidang i:nth-child(1){--lebar:2.4vw;--kanan:4.3vw;background:var(--merah)}
+.bidang i:nth-child(2){--lebar:1vw;--kanan:2.1vw;background:#fff;opacity:.22}
+
+.panggung-3d{
+  position:absolute;z-index:4;width:min(54vw,76svh);aspect-ratio:1.2;
+  left:71%;top:48%;translate:-50% -50%;pointer-events:auto;
+}
+.panggung-3d canvas{width:100%!important;height:100%!important;display:block}
+.stage-switch{position:absolute;z-index:5;top:104px;right:var(--tepi);display:flex;gap:4px}
+.stage-switch button{
+  padding:8px 16px;font-size:.875rem;font-weight:600;border-radius:3px;
+  border:1px solid rgb(255 255 255 / .24);background:rgb(9 9 9 / .82);color:#dcdcdc;
+  transition:background .25s,color .25s,border-color .25s;
+}
+.stage-switch button[aria-pressed="true"]{background:var(--merah);border-color:var(--merah);color:#fff}
+
+.stage-presets{position:absolute;z-index:5;bottom:18px;left:var(--tepi);display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.stage-presets span{font-size:.8125rem;color:#c6c6c6;margin-right:8px}
+.stage-presets button{
+  padding:6px 12px;font-size:.8125rem;font-weight:600;border-radius:3px;
+  border:1px solid rgb(255 255 255 / .24);background:rgb(9 9 9 / .82);color:#dcdcdc;
+  transition:background .2s,border-color .2s;
+}
+.stage-presets button:hover,.stage-presets button.aktif{background:var(--merah);border-color:var(--merah);color:#fff}
+
+/* Luxury GPU-composited specular glint for "berkelas." (solid crisp crimson, zero stutter) */
+@keyframes glintSweep{
+  0%{transform:translate3d(-135%,0,0) skewX(-22deg);opacity:0}
+  12%{opacity:1}
+  30%{transform:translate3d(165%,0,0) skewX(-22deg);opacity:0}
+  100%{transform:translate3d(165%,0,0) skewX(-22deg);opacity:0}
+}
+.kilau-kata{
+  position:relative;
+  display:inline-block;
+  font-style:normal;
+  color:#c41e3a;
+  overflow:hidden;
+  vertical-align:top;
+}
+.kilau-kata::after{
+  content:"";
+  position:absolute;
+  inset:-15% auto -15% 0;
+  width:38%;
+  background:linear-gradient(90deg,transparent 0%,rgb(255 255 255 / .58) 50%,transparent 100%);
+  transform:translate3d(-135%,0,0) skewX(-22deg);
+  pointer-events:none;
+  mix-blend-mode:screen;
+  will-change:transform,opacity;
+  animation:glintSweep 4.8s cubic-bezier(.25,.8,.25,1) infinite;
+}
+
+.muka-isi{
+  position:absolute;z-index:5;inset:78px var(--tepi) clamp(28px,4svh,44px);
+  display:grid;align-items:center;pointer-events:none;
+}
+.muka-isi>div:first-child{max-width:560px;pointer-events:auto}
+.muka-isi>.sorot{pointer-events:auto}
+.muka h1{font-size:clamp(2.8rem,min(5.6vw,11.6svh),6.8rem);line-height:1.02;letter-spacing:-.04em;font-weight:700;max-width:10.5ch}
+.muka h1 span{display:block}
+.muka h1 span:last-child{color:#fff}
+.muka-aksi{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:clamp(18px,2.6svh,28px);max-width:540px}
+.muka-aksi p{flex:0 0 100%;color:#dcdcdc;font-size:1.0625rem;line-height:1.5}
+
+.sorot{
+  position:absolute;right:0;bottom:0;width:236px;
+  background:rgb(9 9 9 / .82);padding:14px 16px;border:1px solid rgb(255 255 255 / .16);border-radius:3px;
+}
+.sorot b{display:block;font-size:1.45rem;font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.sorot>span{color:#c6c6c6;font-size:.875rem}
+.ruas{position:relative;display:block;margin-top:10px}
+.ruas .deret{flex-wrap:nowrap;gap:0}
+.ruas .deret i{flex:1;width:auto;height:26px;margin-right:-4px;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);transition:background-color .25s}
+.ruas .deret i:last-child{margin-right:0}
+.ruas input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+
+/* Marquee Ticker (.pita) */
+.pita{position:relative;z-index:3;overflow:hidden;background:var(--putih);color:var(--hitam)}
+.pita-rel{display:flex;width:max-content;align-items:center;animation:geserPita 28s linear infinite}
+.pita span{display:flex;align-items:center;font-size:clamp(1.25rem,2.1vw,2rem);font-weight:600;letter-spacing:-.025em;line-height:1;white-space:nowrap;padding:clamp(16px,1.7vw,24px) 0}
+.pita i{display:inline-block;width:12px;height:20px;background:var(--merah);margin-inline:clamp(20px,2.2vw,34px);clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+
+/* Section: Statement + Stats (.kata) */
+.kata{
+  position:relative;padding-block:var(--jarak);overflow:hidden;
+  background:
+    linear-gradient(180deg,rgb(9 9 9 / .92) 0%,rgb(9 9 9 / .80) 50%,rgb(9 9 9 / .95) 100%),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=70") center / cover no-repeat;
+}
+[data-tema="terang"] .kata{
+  background:
+    linear-gradient(180deg,rgb(245 244 242 / .94) 0%,rgb(245 244 242 / .86) 50%,rgb(245 244 242 / .95) 100%),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=70") center / cover no-repeat;
+}
+.kata>p{font-size:clamp(1.9rem,1rem + 3.4vw,4.3rem);line-height:1.12;letter-spacing:-.03em;font-weight:500;max-width:22ch;text-wrap:balance}
+.kata>p span{display:inline-block}
+.gerak .kata>p span{color:var(--k3d);transition:color .35s}
+.gerak .kata>p .nyala{color:var(--putih)}
+.angka{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--celah);margin-top:clamp(48px,5vw,88px)}
+.angka>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding-top:20px;border-top:2px solid var(--garis)}
+.angka dt{color:var(--t2);font-size:1rem}
+.angka dd{font-size:clamp(2.6rem,6vw,6rem);font-weight:600;letter-spacing:-.05em;line-height:1;margin-bottom:10px}
+.angka .deret{margin-top:18px;max-width:216px}
+.angka .deret i{opacity:.25;transform:scaleY(.72);transition:background-color .35s,opacity .35s,transform .4s var(--halus)}
+.angka .deret i.lit{opacity:1;transform:scaleY(1);background:var(--merah-kecil)}
+.angka>div{transition:transform .45s var(--halus),border-color .35s}
+.angka>div:hover{transform:translateY(-4px);border-color:var(--merah-kecil)}
+.angka dd{font-variant-numeric:tabular-nums}
+
+/* Section: Sticky 3D iPhone Showcase (.putar) — sharp high-contrast editorial stage */
+.putar{
+  position:relative;height:250svh;
+  background:#0e0c0f;
+  border-top:1px solid rgb(255 255 255 / .12);
+  border-bottom:1px solid rgb(255 255 255 / .12);
+}
+.putar-isi{
+  position:sticky;top:0;height:100svh;min-height:600px;overflow:hidden;
+  display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);
+  background:
+    linear-gradient(90deg,rgb(10 9 12 / .64) 0%,rgb(12 10 14 / .78) 54%,rgb(10 9 12 / .9) 100%),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=75") center / cover no-repeat;
+}
+.layar{position:relative;overflow:hidden;border-right:1px solid rgb(255 255 255 / .09)}
+/* Crisp architectural dot-grid backdrop */
+.layar::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle,rgb(255 255 255 / .18) 1px,transparent 1.4px) 0 0 / 22px 22px;
+  pointer-events:none;
+}
+.layar::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(46% 52% at 50% 50%,rgb(168 36 59 / .2),transparent 72%);
+  pointer-events:none;
+}
+.bidik{
+  --c:rgb(255 255 255 / .36);position:absolute;z-index:1;inset:10% 12% 10% 8%;opacity:.65;pointer-events:none;
+  background:
+    linear-gradient(var(--c) 0 0) 0 0 / 34px 2px,linear-gradient(var(--c) 0 0) 0 0 / 2px 34px,
+    linear-gradient(var(--c) 0 0) 100% 0 / 34px 2px,linear-gradient(var(--c) 0 0) 100% 0 / 2px 34px,
+    linear-gradient(var(--c) 0 0) 0 100% / 34px 2px,linear-gradient(var(--c) 0 0) 0 100% / 2px 34px,
+    linear-gradient(var(--c) 0 0) 100% 100% / 34px 2px,linear-gradient(var(--c) 0 0) 100% 100% / 2px 34px;
+  background-repeat:no-repeat;
+}
+.layar-canvas{position:absolute;z-index:2;inset:4% 8% 4% 4%;display:grid;place-items:center;perspective:1400px;cursor:grab}
+.layar-canvas:active{cursor:grabbing}
+.layar-canvas canvas{width:100%!important;height:100%!important;display:block}
+
+/* Realistic 360° CSS-3D iPhone 18 Pro Max Titanium (Front Video + Real Triple-Camera Back!) */
+.phone-3d-wrap{
+  width:clamp(238px,22vw,300px);aspect-ratio:9/19.5;
+  position:relative;transform-style:preserve-3d;
+  transition:transform .16s ease-out;
+  will-change:transform;
+}
+.phone-face{
+  position:absolute;inset:0;border-radius:46px;
+  backface-visibility:hidden;
+  transform-style:preserve-3d;
+}
+.phone-front{
+  padding:8px;
+  transform:translateZ(9px);
+  background:linear-gradient(155deg,#6f737c 0%,#26282e 22%,#0f1013 52%,#3a3d45 84%,#1e2026 100%);
+  box-shadow:
+    inset 0 0 0 1.5px rgb(255 255 255 / .36),
+    inset 0 0 0 3px rgb(16 17 21 / .92),
+    inset 0 2px 10px rgb(255 255 255 / .12);
+}
+/* Metallic titanium side rail depth slices */
+.phone-slice{
+  position:absolute;inset:0;border-radius:46px;
+  background:linear-gradient(180deg,#5b5e66 0%,#23252c 24%,#43464f 52%,#1b1d23 78%,#4f525a 100%);
+  pointer-events:none;
+}
+/* Real iPhone 18 Pro Max Back Plate (Triple Pro Camera Bump!) */
+.phone-back{
+  transform:rotateY(180deg) translateZ(9px);
+  background:linear-gradient(155deg,#3b252c 0%,#24151a 46%,#301c22 100%);
+  box-shadow:
+    inset 0 0 0 1.5px rgb(255 255 255 / .24),
+    inset 0 0 24px rgb(0 0 0 / .45);
+  display:grid;place-items:center;
+}
+.cam-module{
+  position:absolute;top:16px;left:16px;width:46%;aspect-ratio:1/1.04;
+  border-radius:28px;
+  background:linear-gradient(145deg,rgb(255 255 255 / .08),rgb(0 0 0 / .35));
+  border:1.5px solid rgb(255 255 255 / .16);
+  box-shadow:0 8px 18px rgb(0 0 0 / .48),inset 0 1px 0 rgb(255 255 255 / .18);
+  padding:10px;
+}
+.lens{
+  position:absolute;width:44%;aspect-ratio:1;border-radius:50%;
+  background:
+    radial-gradient(circle at 36% 34%,#4e7ab8 0%,#122038 28%,#06070a 56%,#1f2229 74%,#4a4e58 100%);
+  border:3px solid #2b2e35;
+  box-shadow:0 3px 8px rgb(0 0 0 / .65),inset 0 0 0 1px rgb(255 255 255 / .28);
+}
+.lens-1{top:10px;left:10px}
+.lens-2{bottom:10px;left:10px}
+.lens-3{top:50%;right:10px;translate:0 -50%}
+.cam-flash{
+  position:absolute;top:14px;right:18px;width:16%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,#fff5db 0%,#e2c38f 55%,#7c6a4a 100%);
+  box-shadow:0 0 0 2px rgb(255 255 255 / .18);
+}
+.cam-lidar{
+  position:absolute;bottom:14px;right:18px;width:15%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#222630,#050608);
+  box-shadow:0 0 0 1.5px rgb(255 255 255 / .15);
+}
+.back-logo{
+  width:22%;opacity:.55;fill:#f3e7ea;margin-top:8%;
+}
+/* Hardware Side Buttons: Action + Volume (left) & Power/Camera Control (right) */
+.hw-btn{
+  position:absolute;background:linear-gradient(180deg,#646872,#23252b,#4d515b);
+  border-radius:2px;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .2);
+  transform:translateZ(0);
+}
+.hw-action{left:-3.5px;top:17%;width:3.5px;height:22px}
+.hw-vol-up{left:-3.5px;top:24%;width:3.5px;height:40px}
+.hw-vol-dn{left:-3.5px;top:33%;width:3.5px;height:40px}
+.hw-power{right:-3.5px;top:25%;width:3.5px;height:62px}
+.hw-cam{right:-3px;top:60%;width:3px;height:44px;background:#1b1d22}
+.ant-band{position:absolute;width:4px;height:4px;background:rgb(200 205 215 / .28);z-index:1}
+.ant-tl{left:0;top:9%}.ant-tr{right:0;top:9%}.ant-bl{left:0;bottom:9%}.ant-br{right:0;bottom:9%}
+
+/* Ultra-thin bezel ProMotion OLED Display */
+.phone-screen{
+  position:relative;width:100%;height:100%;border-radius:39px;
+  overflow:hidden;background:#050507;
+  box-shadow:inset 0 0 0 2px #050507;
+}
+.phone-screen video{width:100%;height:100%;object-fit:cover;display:block}
+.phone-island{
+  position:absolute;top:11px;left:50%;translate:-50% 0;z-index:4;
+  width:31%;height:23px;border-radius:99px;background:#040406;
+  box-shadow:inset 0 0 0 1px rgb(255 255 255 / .09),0 2px 6px rgb(0 0 0 / .45);
+  display:flex;align-items:center;justify-content:flex-end;padding-right:7px;
+}
+.phone-island::before{
+  content:"";width:9px;height:9px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#3d5a8a 0%,#0f172a 55%,#040406 100%);
+  box-shadow:inset 0 0 0 1px rgb(255 255 255 / .14);
+}
+.phone-screen::before{
+  content:"";position:absolute;top:3px;left:50%;translate:-50% 0;z-index:4;
+  width:16%;height:2.5px;border-radius:99px;background:rgb(255 255 255 / .12);
+}
+.phone-glare{
+  position:absolute;inset:0;z-index:3;pointer-events:none;
+  background:linear-gradient(122deg,rgb(255 255 255 / .16) 0%,rgb(255 255 255 / .03) 22%,transparent 36%,transparent 76%,rgb(255 255 255 / .05) 100%);
+}
+.phone-home{
+  position:absolute;bottom:7px;left:50%;translate:-50% 0;z-index:4;
+  width:36%;height:4px;border-radius:99px;background:rgb(255 255 255 / .72);
+  box-shadow:0 1px 4px rgb(0 0 0 / .45);pointer-events:none;
+}
+.phone-shadow{
+  position:absolute;bottom:-42px;left:6%;right:6%;height:30px;
+  border-radius:50%;background:radial-gradient(closest-side,rgb(0 0 0 / .56),transparent);
+  transform:rotateX(75deg);pointer-events:none;
+}
+/* Rawit Satu-style Floating Feature Annotation Pills on stage */
+.stage-callouts{position:absolute;z-index:3;inset:0;pointer-events:none}
+.scallout{
+  position:absolute;display:flex;align-items:center;gap:10px;
+  padding:8px 14px;border-radius:3px;
+  background:rgb(18 16 18 / .86);border:1px solid rgb(255 255 255 / .18);
+  font-size:.8125rem;font-weight:600;color:#fff;
+  box-shadow:0 12px 26px -12px rgb(0 0 0 / .7);
+}
+.scallout i{
+  display:grid;place-items:center;width:22px;height:22px;border-radius:50%;
+  background:var(--merah);color:#fff;font-style:normal;font-size:.75rem;font-weight:700;
+}
+.sc-1{top:11%;left:5%}
+.sc-2{top:46%;right:5%}
+.sc-3{bottom:11%;left:6%}
+@media(max-width:960px){.stage-callouts{display:none}}
+/* Rawit Satu-style angle switcher buttons */
+.phone-views{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.phone-views button{
+  padding:7px 14px;border:1px solid var(--garis);border-radius:3px;
+  background:var(--k1b);font-size:.8125rem;font-weight:600;transition:background .2s,border-color .2s;
+}
+.phone-views button.aktif,.phone-views button:hover{background:var(--merah);border-color:var(--merah);color:#fff}
+/* Animated right-hand showcase column (.langkah) */
+@keyframes stepIn{from{opacity:.35;transform:translateX(14px)}to{opacity:1;transform:translateX(0)}}
+.langkah{
+  display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,2.8svh,30px);
+  padding:84px var(--tepi) 40px clamp(20px,2.8vw,44px);color:#fff;
+  background:rgb(10 9 12 / .42);
+}
+[data-tema="terang"] .langkah{color:#fff;background:rgb(10 9 12 / .42)}
+[data-tema="terang"] .langkah p{color:#d4d2d6}
+[data-tema="terang"] .langkah .step-tags span{color:#f0eef2;border-color:rgb(255 255 255 / .2)}
+[data-tema="terang"] .langkah li{border-color:rgb(255 255 255 / .14);background:rgb(255 255 255 / .03)}
+[data-tema="terang"] .audio-btn{background:#18161a;color:#fff;border-color:rgb(255 255 255 / .22)}
+.langkah-head h2{font-size:clamp(2rem,3.6vw,3.6rem);line-height:1.04;letter-spacing:-.04em}
+.langkah-head p{margin-top:8px;color:var(--t2);font-size:.9688rem;max-width:44ch}
+.langkah-prog{height:3px;width:100%;background:var(--garis);border-radius:99px;overflow:hidden;margin-top:14px}
+.langkah-prog i{display:block;height:100%;width:33.33%;background:linear-gradient(90deg,var(--merah),#e0485e);border-radius:99px;transition:transform .55s var(--halus)}
+.langkah ol{display:grid;gap:10px}
+/* Progressive 1 -> 2 -> 3 card reveal on scroll (GPU-friendly transform/opacity) */
+.langkah li{
+  position:relative;isolation:isolate;display:grid;grid-template-columns:52px minmax(0,1fr);
+  column-gap:16px;align-items:start;padding:18px 20px;
+  border:1px solid #2c2830;border-radius:6px;background:#151317;
+  opacity:0;transform:translateY(22px);pointer-events:none;
+  transition:opacity .45s var(--halus),transform .45s var(--halus),border-color .35s,background .35s;
+  cursor:pointer;overflow:hidden;
+}
+.langkah li.terbuka{
+  opacity:.78;transform:translateY(0);pointer-events:auto;
+}
+.langkah li::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:var(--merah);transform:scaleY(0);transform-origin:top;transition:transform .4s var(--halus);
+}
+.langkah li:hover{border-color:#5a2832;background:#1c1619}
+.lempeng{
+  grid-row:1 / span 3;width:46px;height:44px;display:grid;place-items:center;
+  font-weight:700;font-size:1rem;background:#252228;color:#e4e2e6;border-radius:4px;
+  clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);
+  transition:background .35s,color .35s,transform .35s var(--halus);
+}
+.langkah li h3{grid-column:2;font-size:clamp(1.1rem,1.4vw,1.35rem);font-weight:700;letter-spacing:-.02em;color:#fff}
+.langkah li p{grid-column:2;color:#d0cdd3;margin-top:5px;font-size:.9375rem;line-height:1.5}
+.step-tags{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.step-tags span{
+  padding:3px 9px;border-radius:99px;font-size:.75rem;font-weight:600;
+  border:1px solid #38333c;background:#1f1c22;color:#e8e6ea;
+}
+.gerak .langkah li.aktif{
+  opacity:1;transform:translateY(0) translateX(4px);pointer-events:auto;
+  border-color:#a8243b;background:#1f1216;
+  box-shadow:0 12px 28px -16px rgb(138 22 40 / .75);
+}
+.gerak .langkah li.aktif::before{transform:scaleY(1)}
+.gerak .aktif .lempeng{background:var(--merah);color:#fff;transform:scale(1.05)}
+.gerak .aktif .step-tags span{border-color:#8a1628;background:#2c161b;color:#fff}
+.audio-bar{display:flex;align-items:center;gap:12px;margin-top:2px}
+.audio-btn{
+  display:inline-flex;align-items:center;gap:8px;padding:10px 18px;
+  border:1px solid var(--garis);border-radius:99px;background:var(--k1b);
+  font-size:.875rem;font-weight:600;color:var(--putih);transition:background .25s,border-color .25s,transform .2s;
+}
+.audio-btn:hover{border-color:var(--merah);transform:translateY(-1px)}
+.audio-btn.on{background:var(--merah);border-color:var(--merah);color:#fff}
+.audio-hint{font-size:.8125rem;color:var(--t2)}
+
+/* Desktop wrapper transparency; becomes sticky horizontal stage on mobile */
+.zoom-sticky,.hasil-sticky{display:contents}
+.hasil-mobile-meta{display:none}
+
+/* Section: Expanding Service Panels (.zoom) — pure burgundy/charcoal theme (no blue clash) */
+.zoom{
+  padding-block:var(--jarak);
+  position:relative;isolation:isolate;
+  background:#0e090c;
+  border-top:1px solid rgb(138 22 40 / .24);
+}
+.zoom::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    linear-gradient(180deg,rgb(18 8 12 / .88) 0%,rgb(28 10 16 / .82) 50%,rgb(12 8 10 / .94) 100%),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=70") center / cover no-repeat;
+  filter:grayscale(1) contrast(1.05);
+  opacity:.42;
+}
+[data-tema="terang"] .zoom{background:#120a0d;color:#fff}
+[data-tema="terang"] .zoom h2{color:#fff}
+.panel{display:flex;gap:8px;height:clamp(400px,40vw,580px)}
+.panel button{
+  position:relative;flex:1 1 0;min-width:0;overflow:hidden;
+  background:#111;color:#fff;transition:flex-grow .8s var(--halus);
+  padding:26px;display:flex;flex-direction:column;justify-content:flex-end;
+  border:1px solid var(--garis);border-radius:3px;
+}
+.panel button:last-child{clip-path:var(--sudut)}
+.panel button img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--halus),opacity .5s;opacity:.52}
+.panel [aria-expanded="true"] img{opacity:.76;transform:scale(1.04)}
+.panel button::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(9 9 9 / .18),rgb(9 9 9 / .92) 86%);pointer-events:none}
+.panel button .isi{position:relative;z-index:2}
+.panel [aria-expanded="true"]{flex-grow:3.2}
+.panel .num{position:absolute;top:22px;left:22px;z-index:2;font-size:.9375rem;font-weight:700;color:#fff;padding:4px 10px;background:var(--merah);clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.panel h3{font-size:clamp(1.25rem,2vw,2rem);line-height:1.08;letter-spacing:-.03em}
+.panel p{margin-top:8px;color:#e4e4e4;font-size:.9688rem;max-width:44ch;opacity:0;max-height:0;overflow:hidden;transition:opacity .4s,max-height .4s}
+.panel [aria-expanded="true"] p{opacity:1;max-height:160px}
+
+/* Section: Contrast Flip Comparison (.banding) — exact Nara Saku-8 signature */
+.banding{padding-block:var(--jarak);background:#fff;color:#090909;overflow:hidden}
+.banding .kepala p{color:#444}
+.banding-wrap{overflow-x:auto}
+.banding table{width:100%;border-collapse:collapse;min-width:620px}
+.banding th,.banding td{text-align:left;padding:20px 18px;border-bottom:1px solid rgb(9 9 9 / .14);vertical-align:top}
+.banding th{font-size:1.125rem;font-weight:700;letter-spacing:-.02em;background:#f5f4f2}
+.banding th.hi{background:#090909;color:#fff;border-bottom:3px solid var(--merah)}
+.banding td:first-child{font-weight:600;color:#333;width:30%}
+.banding td.ok{color:#090909;font-weight:500}
+.banding-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+
+/* Section: Process Steps (.proses) */
+.proses{
+  padding-block:var(--jarak);border-top:1px solid var(--garis);
+  background:
+    linear-gradient(180deg,rgb(16 14 15 / .91),rgb(12 10 11 / .94)),
+    url("https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1800&q=70") center / cover no-repeat;
+}
+[data-tema="terang"] .proses{
+  background:
+    linear-gradient(180deg,rgb(240 238 235 / .94),rgb(240 238 235 / .96)),
+    url("https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1800&q=70") center / cover no-repeat;
+}
+.proses-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--celah)}
+.proses-item{
+  padding:26px;background:var(--hitam);border:1px solid var(--garis);
+  clip-path:var(--sudut);display:flex;flex-direction:column;gap:12px;
+}
+.proses-item .step-no{
+  display:inline-grid;place-items:center;width:46px;height:40px;font-weight:700;
+  background:var(--merah);color:#fff;clip-path:polygon(7px 0,100% 0,calc(100% - 7px) 100%,0 100%);
+}
+.proses-item h3{font-size:1.25rem;font-weight:600;letter-spacing:-.02em}
+.proses-item p{color:var(--t2);font-size:.9688rem}
+
+/* Section: Gallery Showcase (.hasil) — Nara Saku-8 editorial bento */
+.hasil{
+  padding-block:var(--jarak);border-top:1px solid var(--garis);
+  background:
+    linear-gradient(180deg,rgb(9 9 9 / .93),rgb(9 9 9 / .9)),
+    radial-gradient(circle,rgb(255 255 255 / .055) 1px,transparent 1.5px) 0 0 / 26px 26px,
+    url("https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1800&q=70") center / cover no-repeat;
+}
+[data-tema="terang"] .hasil{
+  background:
+    linear-gradient(180deg,rgb(245 244 242 / .94),rgb(245 244 242 / .94)),
+    url("https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1800&q=70") center / cover no-repeat;
+}
+.galeri-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--celah)}
+.galeri-card{grid-column:span 4;overflow:hidden;border:1px solid var(--garis);border-radius:3px;background:var(--arang);clip-path:var(--sudut);display:flex;flex-direction:column}
+.galeri-card.wide{grid-column:span 8}
+.galeri-card img{aspect-ratio:16/10;transition:transform .6s var(--halus);flex:1;min-height:220px}
+.galeri-card:hover img{transform:scale(1.04)}
+.galeri-cap{
+  padding:18px 20px;min-height:72px;flex-shrink:0;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--garis);
+}
+.galeri-cap b{font-size:1.0313rem;font-weight:600;line-height:1.25}
+.galeri-cap span{font-size:.8125rem;color:var(--merah-kecil);font-weight:700;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;flex-shrink:0}
+.hasil-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+@media(max-width:1024px){.galeri-card,.galeri-card.wide{grid-column:span 12}}
+
+/* Section: Sticky-Side FAQ (.tanya) */
+.tanya{
+  padding-block:var(--jarak);border-top:1px solid var(--garis);
+  background:
+    linear-gradient(180deg,rgb(14 13 14 / .92),rgb(10 9 10 / .95)),
+    url("https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1800&q=70") center / cover no-repeat;
+}
+[data-tema="terang"] .tanya{
+  background:
+    linear-gradient(180deg,rgb(242 240 237 / .94),rgb(242 240 237 / .96)),
+    url("https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1800&q=70") center / cover no-repeat;
+}
+.tanya-grid{display:grid;grid-template-columns:minmax(0,4.5fr) minmax(0,7.5fr);gap:clamp(28px,4vw,64px);align-items:start}
+.tanya-side{position:sticky;top:110px}
+.tanya-side h2{font-size:clamp(2rem,3.6vw,3.6rem);line-height:1.03;letter-spacing:-.04em}
+.tanya-side p{color:var(--t2);margin-top:14px}
+.faq-list details{border-top:1px solid var(--garis);padding:20px 0}
+.faq-list details:last-child{border-bottom:1px solid var(--garis)}
+.faq-list summary{
+  list-style:none;cursor:pointer;font-size:1.125rem;font-weight:600;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";font-size:1.5rem;color:var(--merah-kecil);line-height:1;transition:transform .25s}
+.faq-list details[open] summary::after{transform:rotate(45deg)}
+.faq-list details p{color:var(--t2);margin-top:12px;max-width:64ch;font-size:.9688rem}
+
+/* Section: Contact & WhatsApp Order Form (.kontak) */
+.kontak{padding-block:var(--jarak);background:var(--hitam);border-top:1px solid var(--garis)}
+.kontak-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:start}
+.kontak-cards{display:grid;gap:14px}
+.kcard{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:20px 22px;background:var(--arang);border:1px solid var(--garis);border-radius:3px;
+  text-decoration:none;transition:border-color .25s,transform .25s;
+}
+.kcard:hover{border-color:var(--merah-kecil);transform:translateX(4px)}
+.kcard b{display:block;font-size:1.0625rem}
+.kcard span{color:var(--t2);font-size:.9375rem}
+.kcard .chip{padding:4px 10px;font-size:.8125rem;font-weight:600;background:var(--k2a);border-radius:3px;white-space:nowrap}
+.wa-form{
+  padding:clamp(24px,3vw,38px);background:var(--arang);border:1px solid var(--garis);
+  clip-path:var(--sudut);display:grid;gap:16px;
+}
+.wa-form h3{font-size:1.5rem;letter-spacing:-.02em}
+.field{display:grid;gap:6px}
+.field label{font-size:.9375rem;font-weight:600;color:var(--terang)}
+.field input,.field select,.field textarea{
+  width:100%;padding:12px 14px;background:var(--hitam);border:1px solid var(--garis);
+  border-radius:3px;color:var(--putih);font-size:1rem;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--merah-kecil);outline-offset:1px}
+.copy-toast{font-size:.875rem;color:#6ee7b7;min-height:1.2em}
+
+/* Giant Footer (.kaki) — richer & more alive */
+.kaki{
+  position:relative;overflow:hidden;
+  padding:clamp(64px,7vw,108px) var(--tepi) 32px;
+  background:
+    radial-gradient(55% 65% at 15% 15%,rgb(138 22 40 / .28),transparent 65%),
+    radial-gradient(45% 55% at 88% 82%,rgb(138 22 40 / .16),transparent 65%),
+    #060607;
+  color:#fff;border-top:1px solid rgb(255 255 255 / .12);
+}
+.kaki::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle,rgb(255 255 255 / .06) 1px,transparent 1.5px) 0 0 / 28px 28px;
+  mask:linear-gradient(180deg,#000,transparent 78%);
+}
+.kaki-atas{position:relative;z-index:1;display:grid;grid-template-columns:2.4fr 1fr 1fr;gap:38px;padding-bottom:48px;border-bottom:1px solid rgb(255 255 255 / .14)}
+.kaki-brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:1.1rem;letter-spacing:-.02em;color:#e4e4e4;margin-bottom:14px}
+.kaki-brand svg{width:24px;height:21px;fill:#fff}
+.kaki-atas h2{font-size:clamp(2.2rem,5vw,4.8rem);line-height:.98;letter-spacing:-.045em;margin-bottom:24px;max-width:12ch}
+.kaki-wa-btn{
+  display:inline-flex;align-items:center;gap:12px;
+  padding:14px 28px;border-radius:4px;font-weight:700;font-size:1rem;text-decoration:none;
+  background:#fff;color:#090909 !important;
+  clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);
+  transition:transform .25s var(--halus),box-shadow .25s,background .25s;
+}
+.kaki-wa-btn:hover{background:#f1f1f1;transform:translateY(-2px);box-shadow:0 14px 28px -12px rgb(255 255 255 / .35)}
+.kaki-wa-btn::before{content:"";width:9px;height:9px;border-radius:50%;background:#16a34a}
+.kaki h3{font-size:.8125rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#a8a8a8;margin-bottom:16px}
+.kaki ul{display:grid;gap:12px}
+.kaki ul a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#d6d6d6;transition:color .2s,transform .2s}
+.kaki ul a:hover{color:#fff;transform:translateX(4px)}
+.kaki-pill{
+  display:inline-flex;align-items:center;gap:8px;margin-top:16px;
+  padding:6px 12px;border-radius:99px;font-size:.8125rem;font-weight:600;
+  border:1px solid rgb(255 255 255 / .14);background:rgb(255 255 255 / .05);color:#d4f7df;
+}
+.kaki-pill i{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px #22c55e}
+.kaki-bawah{position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:22px;color:#9b9b9b;font-size:.9rem}
+
+/* Motion & Accessibility */
+@keyframes kilat{0%{opacity:0}12%{opacity:1}100%{opacity:0}}
+@keyframes geserPita{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* Bidirectional slide-in choreography for Katalog & Proyek (.hasil) */
+@keyframes kBotBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3.5px)}}
+@keyframes kBotWave{0%,100%{transform:rotate(0deg)}25%{transform:rotate(-26deg)}55%{transform:rotate(12deg)}75%{transform:rotate(-18deg)}}
+@keyframes kBotBlink{0%,44%,48%,92%,96%,100%{transform:scaleY(1)}46%,94%{transform:scaleY(0.1)}}
+@keyframes kBotLegL{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(14deg)}}
+@keyframes kBotLegR{0%,100%{transform:rotate(14deg)}50%{transform:rotate(-8deg)}}
+@keyframes kBotOrb{0%,100%{opacity:1;filter:drop-shadow(0 0 6px #e0485e)}50%{opacity:.5;filter:drop-shadow(0 0 2px #8a1628)}}
+.kaki-wordmark{position:relative;display:inline-block}
+.kaki-robot{
+  position:absolute;top:-54px;left:43%;width:58px;height:64px;
+  pointer-events:none;z-index:2;animation:kBotBob 2.8s ease-in-out infinite;
+}
+.kaki-robot .r-arm-r{transform-origin:43px 31px;animation:kBotWave 2.4s ease-in-out infinite}
+.kaki-robot .r-eye{transform-origin:center;transform-box:fill-box;animation:kBotBlink 4.2s ease-in-out infinite}
+.kaki-robot .r-leg-l{transform-origin:24px 47px;animation:kBotLegL 1.8s ease-in-out infinite}
+.kaki-robot .r-leg-r{transform-origin:34px 47px;animation:kBotLegR 1.8s ease-in-out infinite}
+.kaki-robot .r-orb{animation:kBotOrb 2s ease-in-out infinite}
+@media(max-width:640px){.kaki-robot{top:-44px;left:40%;width:46px;height:52px}}
+
+.galeri-card.slide-left{opacity:0;transform:translateX(-110px);transition:opacity 1.35s cubic-bezier(.16,.84,.24,1),transform 1.5s cubic-bezier(.16,.84,.24,1)}
+.galeri-card.slide-right{opacity:0;transform:translateX(110px);transition:opacity 1.35s cubic-bezier(.16,.84,.24,1),transform 1.5s cubic-bezier(.16,.84,.24,1)}
+.galeri-card.slide-left.tampak,.galeri-card.slide-right.tampak{opacity:1;transform:translateX(0)}
+.galeri-card:nth-child(1){transition-delay:0s}
+.galeri-card:nth-child(2){transition-delay:.2s}
+.galeri-card:nth-child(3){transition-delay:.38s}
+.galeri-card:nth-child(4){transition-delay:.24s}
+.galeri-card:nth-child(5){transition-delay:.46s}
+.galeri-card.slide-left.tampak:hover,.galeri-card.slide-right.tampak:hover{transition-delay:0s;transition-duration:.35s;border-color:var(--merah-kecil)}
+
+[data-muncul]{opacity:0;transform:translateY(20px);transition:opacity .5s var(--halus),transform .5s var(--halus)}
+.tampak{opacity:1;transform:none}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}
+@media(prefers-reduced-motion:reduce){
+  .pita-rel{animation:none}
+  [data-muncul]{opacity:1;transform:none;transition:none}
+}
+
+@media(max-width:1024px){
+  .kop nav{display:none}
+  .kepala,.tanya-grid,.kontak-grid,.kaki-atas{grid-template-columns:1fr}
+  .tanya-side{position:static}
+  .proses-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .galeri-grid{grid-template-columns:1fr}
+}
+/* After user completes all 3 cards, release sticky pin so scrolling back up is instant! */
+.putar.selesai{height:auto !important}
+.putar.selesai .putar-isi{position:relative !important;height:auto !important;min-height:100svh}
+.putar.selesai .layar{height:100svh;min-height:420px}
+@media(max-width:960px){.putar.selesai .layar{height:52svh;min-height:380px}}
+
+/* Mobile dock active state */
+.mobile-dock{display:none}
+.mobile-dock{display:none}
+
+@media(max-width:960px){
+  body{padding-bottom:84px}
+  .panggung-3d{width:min(88vw,46svh);left:50%;top:36%;opacity:.98}
+  .jendela{--lebar:100vw;--kanan:0;--lereng:0px;opacity:.22}
+  .bidang,.sorot,.stage-presets{display:none}
+  /* Luxury GPU-composited specular glint for "berkelas." (solid crisp crimson, zero stutter) */
+@keyframes glintSweep{
+  0%{transform:translate3d(-135%,0,0) skewX(-22deg);opacity:0}
+  12%{opacity:1}
+  30%{transform:translate3d(165%,0,0) skewX(-22deg);opacity:0}
+  100%{transform:translate3d(165%,0,0) skewX(-22deg);opacity:0}
+}
+.kilau-kata{
+  position:relative;
+  display:inline-block;
+  font-style:normal;
+  color:#c41e3a;
+  overflow:hidden;
+  vertical-align:top;
+}
+.kilau-kata::after{
+  content:"";
+  position:absolute;
+  inset:-15% auto -15% 0;
+  width:38%;
+  background:linear-gradient(90deg,transparent 0%,rgb(255 255 255 / .58) 50%,transparent 100%);
+  transform:translate3d(-135%,0,0) skewX(-22deg);
+  pointer-events:none;
+  mix-blend-mode:screen;
+  will-change:transform,opacity;
+  animation:glintSweep 4.8s cubic-bezier(.25,.8,.25,1) infinite;
+}
+
+.muka-isi{align-items:end;padding-bottom:28px}
+  .muka h1{font-size:clamp(2.35rem,10.5vw,3.9rem)}
+  .muka-aksi{gap:10px}
+  .muka-aksi .tombol{min-height:48px;padding:0 88px 0 22px;font-size:.9375rem;background-size:80px 100%,auto,auto}
+  .muka-aksi .tombol::before{background-size:80px 100%,auto,auto}
+
+  /* Swipeable horizontal stats strip */
+  .angka{
+    display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,78%);grid-template-columns:none;
+    gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;
+    padding-bottom:10px;margin-top:36px;scrollbar-width:none;
+  }
+  .angka::-webkit-scrollbar{display:none}
+  .angka>div{scroll-snap-align:start;padding:18px;border:1px solid var(--garis);border-top:2px solid var(--merah-kecil);border-radius:6px;background:#121114}
+
+  /* Nara Saku-8 sticky scroll-linked 3D phone animation on mobile — FULL unclipped phone */
+  .putar{height:210svh}
+  .putar-isi{
+    position:sticky;top:0;height:100svh;min-height:600px;
+    padding-top:68px;padding-bottom:72px;box-sizing:border-box;
+    grid-template-columns:1fr;grid-template-rows:minmax(0,1.25fr) auto;
+  }
+  .layar{min-height:0;overflow:hidden;border-right:0;border-bottom:1px solid rgb(255 255 255 / .1)}
+  .layar-canvas{inset:0}
+  .layar::before,.layar::after{clip-path:none}
+  .bidik{inset:6%}
+  .langkah{padding:14px 20px 12px;gap:10px;width:100%;max-width:100vw;overflow:hidden}
+  .langkah-head h2{font-size:clamp(1.35rem,5.4vw,1.85rem);line-height:1.1}
+  .langkah-head p{font-size:.84rem;margin-top:3px;max-width:100%}
+  .langkah-prog{margin-top:6px}
+  .langkah ol{display:grid;gap:0}
+  .langkah li{display:none;min-height:0;padding:12px 14px;opacity:1;transform:none;pointer-events:auto}
+  .langkah li.terbuka{display:grid;opacity:1}
+  .langkah li.aktif{display:grid;opacity:1;transform:none}
+  .langkah li p{font-size:.84rem;line-height:1.42}
+  .audio-bar{margin-top:2px}
+
+  /* Scroll-driven pinned horizontal glide for Layanan Kami on mobile — balanced, no dead space */
+  .zoom{height:165svh;padding-block:0;overflow:visible}
+  .zoom-sticky{
+    display:flex;flex-direction:column;justify-content:flex-start;
+    position:sticky;top:0;height:100svh;overflow:hidden;
+    padding-top:86px;padding-bottom:84px;
+  }
+  .zoom .kepala{margin-bottom:16px}
+  .zoom .kepala h2{font-size:clamp(1.9rem,8vw,2.6rem)}
+  .panel{
+    display:flex;flex-direction:row;flex:1;height:auto;max-height:60svh;overflow:visible;
+    gap:14px;margin-inline:0;padding-inline:0;padding-bottom:0;
+    will-change:transform;transition:transform .08s linear;
+  }
+  .panel button,.panel [aria-expanded="true"]{
+    flex:0 0 calc(100vw - var(--tepi) * 2 - 14px);
+    height:100%;min-height:360px;clip-path:var(--sudut);
+  }
+  .panel button p{opacity:1;max-height:200px}
+  .panel button img{opacity:.76}
+
+  /* Hide contact info cards on mobile — show WhatsApp form directly */
+  .kontak-cards{display:none}
+  .kontak-grid{grid-template-columns:1fr}
+
+  /* Scroll-driven pinned horizontal showcase for Katalog & Proyek on mobile — balanced, full */
+  .hasil{height:275svh;padding-block:0;overflow:visible}
+  .hasil-sticky{
+    display:flex;flex-direction:column;justify-content:flex-start;
+    position:sticky;top:0;height:100svh;overflow:hidden;
+    padding-top:86px;padding-bottom:84px;
+  }
+  .hasil .kepala{margin-bottom:10px}
+  .hasil .kepala h2{font-size:clamp(1.9rem,8vw,2.6rem)}
+  .hasil-mobile-meta{
+    display:flex;align-items:center;gap:12px;margin-bottom:16px;
+    font-size:.8125rem;font-weight:700;letter-spacing:.08em;color:#e0485e;
+  }
+  .hasil-mobile-meta .h-prog{flex:1;height:3px;border-radius:99px;background:rgb(255 255 255 / .14);overflow:hidden}
+  .hasil-mobile-meta .h-prog i{display:block;height:100%;width:20%;background:var(--merah-kecil);border-radius:99px;transition:transform .12s linear}
+  .galeri-grid{
+    display:flex;flex-direction:row;flex:1;max-height:56svh;gap:14px;
+    overflow:visible;margin-inline:0;padding-inline:0;
+    will-change:transform;transition:transform .08s linear;
+  }
+  .galeri-card,.galeri-card.wide{
+    flex:0 0 calc(100vw - var(--tepi) * 2 - 14px);
+    height:100%;width:auto;opacity:1 !important;transform:none !important;transition:border-color .25s !important;
+  }
+  .galeri-card img{min-height:0;flex:1;height:100%;object-fit:cover}
+  .galeri-cap{padding:14px 16px;min-height:66px;gap:10px}
+  .galeri-cap b{font-size:.9688rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .galeri-cap span{font-size:.75rem}
+
+  /* Floating bottom Liquid Glass icon-only dock (ultra-clear iPhone glass) */
+  .mobile-dock{
+    position:fixed;left:50%;bottom:16px;translate:-50% 0;z-index:40;
+    display:flex;align-items:center;gap:6px;padding:7px;
+    border-radius:999px;
+    background:linear-gradient(180deg,rgb(255 255 255 / .09) 0%,rgb(255 255 255 / .02) 100%);
+    backdrop-filter:blur(14px) saturate(210%) brightness(1.08);
+    -webkit-backdrop-filter:blur(14px) saturate(210%) brightness(1.08);
+    border:1px solid rgb(255 255 255 / .24);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / .52),
+      inset 0 -1px 0 rgb(255 255 255 / .12),
+      0 14px 36px rgb(0 0 0 / .28);
+  }
+  .mobile-dock a{
+    width:46px;height:46px;border-radius:50%;
+    display:grid;place-items:center;
+    text-decoration:none;color:rgb(255 255 255 / .9);
+    transition:background .28s var(--halus),color .25s,transform .22s var(--halus),box-shadow .28s;
+  }
+  .mobile-dock a svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 3px rgb(0 0 0 / .35))}
+  .mobile-dock a:active{transform:scale(.9)}
+  .mobile-dock a.aktif{
+    background:linear-gradient(180deg,rgb(255 255 255 / .24),rgb(255 255 255 / .07));
+    color:#fff;
+    box-shadow:inset 0 1px 0 rgb(255 255 255 / .58),0 4px 12px rgb(0 0 0 / .18);
+  }
+  .mobile-dock a.dock-wa{
+    background:linear-gradient(180deg,rgb(190 42 68 / .78) 0%,rgb(122 19 35 / .72) 100%);
+    color:#fff;
+    box-shadow:inset 0 1px 0 rgb(255 255 255 / .46),0 6px 18px rgb(138 22 40 / .42);
+  }
+  .mobile-dock a.dock-wa svg{fill:currentColor;stroke:none}
+}
+</style>
+</head>
+<body>
+
+<svg hidden aria-hidden="true"><defs>
+  <symbol id="kv-mark" viewBox="0 0 46 40"><path fill-rule="evenodd" d="M11 0h35L35 40H0zM15 8h6l-3 10 9-10h7L23 20l8 12h-7l-7-10-3 10h-6z"/></symbol>
+</defs></svg>
+
+<header class="kop" id="kop">
+  <a class="nama" href="#atas" aria-label="Kyyvora Beranda">
+    <svg viewBox="0 0 46 40" aria-hidden="true"><use href="#kv-mark"/></svg>
+    <span>Kyyvora</span>
+  </a>
+  <nav aria-label="Navigasi utama">
+    <a href="#tentang">Tentang</a>
+    <a href="#putar">Undangan</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+  <div class="kop-kanan">
+    <button class="tema" type="button" id="temaBtn" aria-label="Ganti tema gelap atau terang">
+      <i></i>
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4l1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4l1.4-1.4"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <a class="nav-cta" href="https://wa.me/6285893638145?text=Halo%20Kyyvora!%20Saya%20ingin%20konsultasi%20undangan%20digital%20%2F%20website." target="_blank" rel="noopener">Chat WA</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO (.muka) -->
+  <section class="muka" id="atas">
+    <div class="jauh" aria-hidden="true"></div>
+    <div class="jendela" aria-hidden="true"></div>
+    <div class="bidang" aria-hidden="true"><i></i><i></i></div>
+
+    <div class="panggung-3d" id="heroStage" aria-label="MacBook Pro 3D interaktif Kyyvora: seret dengan kursor untuk memutar"></div>
+
+    <div class="muka-isi">
+      <div>
+        <h1>
+          <span>Momen spesial,</span>
+          <span>tampil <em class="kilau-kata">berkelas.</em></span>
+        </h1>
+        <div class="muka-aksi">
+          <p>Undangan digital interaktif &amp; website profesional dari Bekasi. Cepat dibuka di semua layar, siap dibagikan ke WhatsApp &amp; Instagram.</p>
+          <a class="tombol" href="https://wa.me/6285893638145?text=Halo%20Kyyvora!%20Saya%20mau%20pesan%20undangan%20digital%20%2F%20website." target="_blank" rel="noopener">Chat WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="sorot">
+        <b id="sorotLabel">Layar Laptop · 78%</b>
+        <span>Geser untuk buka / tutup layar</span>
+        <label class="ruas" aria-label="Atur bukaan layar laptop 3D">
+          <div class="deret" id="heroTicks">
+            <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i>
+          </div>
+          <input type="range" id="heroRange" min="0" max="100" value="78">
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE (.pita) -->
+  <div class="pita" aria-hidden="true">
+    <div class="pita-rel">
+      <span>Undangan Digital<i></i>Jasa Pembuatan Website<i></i>Undangan Pernikahan<i></i>Landing Page Bisnis<i></i>Company Profile<i></i>RSVP &amp; Google Maps<i></i></span>
+      <span>Undangan Digital<i></i>Jasa Pembuatan Website<i></i>Undangan Pernikahan<i></i>Landing Page Bisnis<i></i>Company Profile<i></i>RSVP &amp; Google Maps<i></i></span>
+    </div>
+  </div>
+
+  <!-- STATEMENT + STATS (.kata) -->
+  <section class="kata wadah" id="tentang">
+    <p id="kataText">
+      <span>Setiap</span> <span>momen</span> <span>spesial</span> <span>dan</span> <span>bisnis</span> <span>kamu</span> <span>layak</span> <span>tampil</span> <span>rapi,</span> <span>cepat,</span> <span>dan</span> <span>mudah</span> <span>diakses</span> <span>dari</span> <span>layar</span> <span>mana</span> <span>pun.</span>
+    </p>
+    <dl class="angka" id="statsGrid">
+      <div data-muncul data-count="100" data-suffix="+">
+        <dt>Undangan digital selesai</dt>
+        <dd>0+</dd>
+        <div class="deret"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div data-muncul data-count="50" data-suffix="+">
+        <dt>Website bisnis &amp; portofolio</dt>
+        <dd>0+</dd>
+        <div class="deret"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+      </div>
+      <div data-muncul data-count="99" data-suffix="%">
+        <dt>Tingkat kepuasan klien</dt>
+        <dd>0%</dd>
+        <div class="deret"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+    </dl>
+  </section>
+
+  <!-- STICKY 3D SHOWCASE (.putar) -->
+  <section class="putar" id="putar">
+    <div class="putar-isi">
+      <div class="layar">
+        <div class="bidik" aria-hidden="true"></div>
+        <div class="layar-canvas" id="putarStage" aria-label="Model 3D Rawit Satu asli berisi video undangan digital Kyyvora">
+          <video id="inviteVideo" src="assets/undangan-demo.mp4" autoplay muted loop playsinline preload="auto" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none"></video>
+        </div>
+      </div>
+      <div class="langkah">
+        <div class="langkah-head">
+          <h2>Lihat isi undanganmu.</h2>
+          <p>Tampilan undangan digital asli yang siap dibuka tamu dari WhatsApp.</p>
+          <div class="langkah-prog" aria-hidden="true"><i id="langkahProg"></i></div>
+        </div>
+        <ol id="langkahList">
+          <li class="aktif terbuka" data-step="0">
+            <span class="lempeng">01</span>
+            <h3>Undangan Digital di Layar HP</h3>
+            <p>Video undangan digital aslimu tampil tajam menyatu dengan layar lengkung smartphone 3D yang ikut berputar saat di-scroll.</p>
+            <div class="step-tags"><span>Video HD</span><span>Layar Lengkung</span><span>Mobile-First</span></div>
+          </li>
+          <li data-step="1">
+            <span class="lempeng">02</span>
+            <h3>RSVP, Maps &amp; Musik Latar</h3>
+            <p>Tamu cukup buka satu tautan dari WhatsApp untuk melihat detail acara, galeri foto, countdown, dan konfirmasi hadir.</p>
+            <div class="step-tags"><span>RSVP Online</span><span>Google Maps</span><span>Musik Latar</span></div>
+          </li>
+          <li data-step="2">
+            <span class="lempeng">03</span>
+            <h3>Unlimited Edit &amp; Siap Sebar</h3>
+            <p>Revisi fleksibel lewat WhatsApp (+62 858-9363-8145) dan cek referensi desain terbaru di Instagram @kyyymuhh.</p>
+            <div class="step-tags"><span>Unlimited Edit</span><span>Link Unik</span><span>Support WA</span></div>
+          </li>
+        </ol>
+        <div class="audio-bar">
+          <button type="button" id="vidMuteBtn" class="audio-btn">Suara: Off</button>
+          <span class="audio-hint">Klik &amp; seret HP untuk memutar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPANDING SERVICES (.zoom) -->
+  <section class="zoom wadah" id="layanan">
+    <div class="zoom-sticky">
+    <div class="kepala">
+      <div>
+        <h2>Layanan kami.</h2>
+      </div>
+    </div>
+    <div class="panel" id="zoomPanel">
+      <button type="button" aria-expanded="true">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80" alt="Layanan Undangan Digital Kyyvora" loading="lazy">
+        <span class="num">01</span>
+        <div class="isi">
+          <h3>Undangan Digital</h3>
+          <p>Wedding, aqiqah, khitanan, ulang tahun, hingga lamaran. Lengkap dengan RSVP online, Google Maps, musik latar, galeri foto, countdown, dan unlimited edit.</p>
+        </div>
+      </button>
+      <button type="button" aria-expanded="false">
+        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1200&q=80" alt="Layanan Pembuatan Website Kyyvora" loading="lazy">
+        <span class="num">02</span>
+        <div class="isi">
+          <h3>Pembuatan Website</h3>
+          <p>Company profile, landing page, portofolio, UMKM, hingga toko online. Responsif di semua layar, SEO friendly, admin panel, dan free domain 1 tahun (paket pilihan).</p>
+        </div>
+      </button>
+    </div>
+    </div>
+  </section>
+
+  <!-- GALLERY (.hasil) -->
+  <section class="hasil wadah" id="hasil">
+    <div class="hasil-sticky">
+    <div class="kepala">
+      <div>
+        <h2>Katalog &amp; Proyek.</h2>
+      </div>
+    </div>
+    <div class="hasil-mobile-meta" aria-hidden="true">
+      <span id="hasilCount">01 / 05</span>
+      <div class="h-prog"><i id="hasilProg"></i></div>
+    </div>
+    <div class="galeri-grid" id="hasilTrack">
+      <a class="galeri-card slide-left" href="https://kyyvora.unweb.id/tema-undangan/" target="_blank" rel="noopener" data-muncul style="text-decoration:none">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80" alt="Katalog Undangan Pernikahan Wedding Kyyvora" loading="lazy">
+        <div class="galeri-cap"><b>Undangan Wedding</b><span>Lihat Tema ↗</span></div>
+      </a>
+      <a class="galeri-card slide-left" href="https://kyyvora.unweb.id/tema-undangan/?category=aqiqah" target="_blank" rel="noopener" data-muncul style="text-decoration:none">
+        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1000&q=80" alt="Katalog Undangan Aqiqah Kyyvora" loading="lazy">
+        <div class="galeri-cap"><b>Undangan Aqiqah</b><span>Lihat Tema ↗</span></div>
+      </a>
+      <a class="galeri-card slide-left" href="https://kyyvora.unweb.id/tema-undangan/?category=khitan" target="_blank" rel="noopener" data-muncul style="text-decoration:none">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=80" alt="Katalog Undangan Khitanan Kyyvora" loading="lazy">
+        <div class="galeri-cap"><b>Undangan Khitan</b><span>Lihat Tema ↗</span></div>
+      </a>
+      <a class="galeri-card slide-right" href="https://kyyvora.unweb.id/tema-undangan/?category=ulang-tahun" target="_blank" rel="noopener" data-muncul style="text-decoration:none">
+        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1000&q=80" alt="Katalog Undangan Ulang Tahun Kyyvora" loading="lazy">
+        <div class="galeri-cap"><b>Undangan Ulang Tahun</b><span>Lihat Tema ↗</span></div>
+      </a>
+      <a class="galeri-card wide slide-right" href="https://wa.me/6285893638145?text=Halo%20Kyyvora!%20Boleh%20lihat%20contoh%20website%20yang%20pernah%20dikerjakan%3F" target="_blank" rel="noopener" data-muncul style="text-decoration:none">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80" alt="Project Pembuatan Website Kyyvora" loading="lazy">
+        <div class="galeri-cap"><b>Project Website</b><span>Demo WA ↗</span></div>
+      </a>
+    </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & WHATSAPP ORDER FORM (.kontak) -->
+  <section class="kontak wadah" id="kontak">
+    <div class="kepala">
+      <div>
+        <h2>Siap wujudkan proyekmu?</h2>
+      </div>
+    </div>
+    <div class="kontak-grid">
+      <div class="kontak-cards">
+        <a class="kcard" href="https://wa.me/6285893638145" target="_blank" rel="noopener">
+          <div><b>WhatsApp</b><span>+62 858-9363-8145</span></div>
+          <span class="chip">Chat →</span>
+        </a>
+        <a class="kcard" href="https://instagram.com/kyyymuhh" target="_blank" rel="noopener">
+          <div><b>IG</b><span>@kyyymuhh</span></div>
+          <span class="chip">Follow / DM →</span>
+        </a>
+        <button class="kcard" type="button" id="copyEmailBtn">
+          <div><b>Email</b><span>muhammadyuusronn@gmail.com</span></div>
+          <span class="chip">Salin</span>
+        </button>
+        <div class="kcard">
+          <div><b>Lokasi Studio</b><span>Bekasi, Indonesia</span></div>
+          <span class="chip">24/7 Online</span>
+        </div>
+        <div class="copy-toast" id="copyToast" aria-live="polite"></div>
+      </div>
+
+      <form class="wa-form" id="waForm">
+        <h3>Kirim Pesan via WhatsApp</h3>
+        <div class="field">
+          <label for="fName">Nama Lengkap</label>
+          <input id="fName" name="name" type="text" placeholder="Masukkan nama lengkap kamu" required>
+        </div>
+        <div class="field">
+          <label for="fService">Jenis Layanan</label>
+          <select id="fService" name="service" required>
+            <option value="">Pilih jenis layanan</option>
+            <option value="Undangan Digital">Undangan Digital</option>
+            <option value="Pembuatan Website">Pembuatan Website</option>
+            <option value="Konsultasi">Konsultasi</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fMsg">Detail Kebutuhan</label>
+          <textarea id="fMsg" name="message" rows="4" placeholder="Ceritakan konsep, tanggal acara, atau website yang ingin dibuat..." required></textarea>
+        </div>
+        <button type="submit" class="tombol merah">Kirim ke WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="kaki">
+  <div class="kaki-atas">
+    <div>
+      <div class="kaki-brand"><svg viewBox="0 0 46 40" aria-hidden="true"><use href="#kv-mark"/></svg><span>Kyyvora Studio</span></div>
+      <h2>Wujudkan bersama <span class="kaki-wordmark">Kyy<svg class="kaki-robot" viewBox="0 0 60 66" aria-hidden="true">
+        <line x1="29" y1="8" x2="29" y2="16" stroke="#c8c5cc" stroke-width="2.5" stroke-linecap="round"/>
+        <circle class="r-orb" cx="29" cy="6" r="4" fill="#e0485e"/>
+        <rect x="13" y="15" width="32" height="22" rx="9" fill="#f3f1f5" stroke="#8a1628" stroke-width="1.8"/>
+        <rect x="18" y="20" width="22" height="12" rx="5" fill="#120c10"/>
+        <ellipse class="r-eye" cx="24" cy="26" rx="2.6" ry="3.2" fill="#ff5e78"/>
+        <ellipse class="r-eye" cx="34" cy="26" rx="2.6" ry="3.2" fill="#ff5e78"/>
+        <circle cx="29" cy="30" r="1.2" fill="#ff9fb0"/>
+        <rect x="10" y="22" width="4" height="8" rx="2" fill="#8a1628"/>
+        <rect x="44" y="22" width="4" height="8" rx="2" fill="#8a1628"/>
+        <rect x="19" y="38" width="20" height="13" rx="6" fill="#23191e" stroke="#f3f1f5" stroke-width="1.6"/>
+        <path d="M26 42h6l-3 5z" fill="#e0485e"/>
+        <rect x="11" y="40" width="7" height="4" rx="2" fill="#f3f1f5"/>
+        <g class="r-arm-r"><rect x="40" y="34" width="12" height="4.5" rx="2.2" fill="#f3f1f5"/><circle cx="52" cy="36.2" r="2.6" fill="#e0485e"/></g>
+        <g class="r-leg-l"><rect x="21" y="49" width="5" height="12" rx="2.5" fill="#c8c5cc"/><ellipse cx="23.5" cy="61" rx="4" ry="2.4" fill="#8a1628"/></g>
+        <g class="r-leg-r"><rect x="32" y="49" width="5" height="12" rx="2.5" fill="#c8c5cc"/><ellipse cx="34.5" cy="61" rx="4" ry="2.4" fill="#8a1628"/></g>
+      </svg>vora.</span></h2>
+      <a class="tombol" href="https://wa.me/6285893638145" target="_blank" rel="noopener">Chat WhatsApp</a>
+    </div>
+    <div>
+      <h3>Layanan</h3>
+      <ul>
+        <li><a href="https://kyyvora.unweb.id/" target="_blank" rel="noopener">Undangan Digital ↗</a></li>
+        <li><a href="#hasil">Pembuatan Website</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Terhubung</h3>
+      <ul>
+        <li><a href="https://wa.me/6285893638145" target="_blank" rel="noopener">+62 858-9363-8145</a></li>
+        <li><a href="https://instagram.com/kyyymuhh" target="_blank" rel="noopener">IG @kyyymuhh</a></li>
+        <li><a href="mailto:muhammadyuusronn@gmail.com">muhammadyuusronn@gmail.com</a></li>
+        <li style="color:#9b9b9b">Bekasi, Indonesia</li>
+      </ul>
+    </div>
+  </div>
+  <div class="kaki-bawah">
+    <span>© 2026 Kyyvora. Semua hak dilindungi.</span>
+    <span>Undangan Digital &amp; Website Profesional</span>
+  </div>
+</footer>
+
+<nav class="mobile-dock" aria-label="Navigasi cepat ponsel">
+  <a href="#atas" data-dock="atas" aria-label="Beranda" title="Beranda">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/></svg>
+  </a>
+  <a href="#layanan" data-dock="layanan" aria-label="Layanan kami" title="Layanan kami">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18h3"/></svg>
+  </a>
+  <a href="#hasil" data-dock="hasil" aria-label="Katalog &amp; Proyek" title="Katalog &amp; Proyek">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>
+  </a>
+  <a href="https://wa.me/6285893638145" target="_blank" rel="noopener" class="dock-wa" aria-label="WhatsApp" title="WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.9A8.5 8.5 0 0 1 7.9 19.4L3.5 20.5l1.2-4.2A8.5 8.5 0 1 1 20.5 11.9Zm-4.8 3c-.2.6-1.2 1.1-1.7 1.2-.5.1-1 .1-1.7-.1a14 14 0 0 1-1.6-.6 12 12 0 0 1-4.3-3.8c-.4-.5-1-1.4-1-2.6s.6-1.8.8-2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.3 0 .5l-.4.5-.3.3c-.1.1-.2.3-.1.5.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.8.9c.2.1.4.2.4.3.1.2.1.7-.1 1.2Z"/></svg>
+  </a>
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="kv-3d-engine.js"></script>
+<script src="rawit-phone-engine.js"></script>
+<script>
+(function(){
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const kop = document.getElementById('kop');
+  let lastY = 0;
+
+  // Theme toggle with View Transitions
+  document.getElementById('temaBtn').addEventListener('click', ()=>{
+    const apply = ()=>{
+      const next = root.dataset.tema === 'terang' ? 'gelap' : 'terang';
+      root.dataset.tema = next;
+      try{ localStorage.setItem('kv_tema', next); }catch(e){}
+    };
+    if(!reduced && document.startViewTransition){ document.startViewTransition(apply); }
+    else{ apply(); }
+  });
+
+  // IntersectionObserver reveals (smooth bidirectional reveal on BOTH desktop & mobile)
+  if(!reduced && 'IntersectionObserver' in window){
+    const io = new IntersectionObserver(es=>es.forEach(en=>{
+      if(en.isIntersecting){ en.target.classList.add('tampak'); io.unobserve(en.target); }
+    }), {rootMargin:'0px 0px -8% 0px', threshold: 0.05});
+    document.querySelectorAll('[data-muncul]').forEach(el=>io.observe(el));
+  }
+
+  // Expanding service panels (.zoom) — auto-zoom on hover without clicking!
+  const zoomBtns = document.querySelectorAll('#zoomPanel button');
+  function expandPanel(btn){
+    zoomBtns.forEach(b=>b.setAttribute('aria-expanded', b===btn));
+  }
+  zoomBtns.forEach(btn=>{
+    btn.addEventListener('pointerenter', ()=>expandPanel(btn));
+    btn.addEventListener('mouseenter', ()=>expandPanel(btn));
+    btn.addEventListener('focus', ()=>expandPanel(btn));
+    btn.addEventListener('click', ()=>expandPanel(btn));
+  });
+
+  // Copy email to clipboard
+  const copyToast = document.getElementById('copyToast');
+  document.getElementById('copyEmailBtn').addEventListener('click', ()=>{
+    const email = 'muhammadyuusronn@gmail.com';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).then(()=>{ copyToast.textContent = 'Email disalin: ' + email; });
+    } else {
+      copyToast.textContent = 'Email: ' + email;
+    }
+    setTimeout(()=>{ copyToast.textContent = ''; }, 3500);
+  });
+
+  // WhatsApp order form
+  document.getElementById('waForm').addEventListener('submit', e=>{
+    e.preventDefault();
+    const f = e.target;
+    const msg = `Halo Kyyvora!\nSaya tertarik dengan layanan Anda.\n\nSaya *${f.name.value}* ingin bertanya tentang layanan *${f.service.value}*\n\nDetail Kebutuhan :\n${f.message.value}`;
+    window.open('https://wa.me/6285893638145?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    f.reset();
+  });
+
+  // 3D Stages:
+  // 1) Hero (#heroStage) = LAPTOP 3D ONLY (Pembuatan Website)
+  const heroV = window.Kyyvora3D ? Kyyvora3D.createStage(document.getElementById('heroStage'), {
+    accentHex: 0xa8243b, accentStr: '#a8243b', metalHex: 0x262930, envHex: 0x1a1c22,
+    initialMode: 'website', initialOpen: 0.78, distance: 7.4, allowWheelZoom: true
+  }) : null;
+
+  // 2) Putar (#putarStage) = EXACT Rawit 1 sculpted 3D phone model (36k+ vertices) with hybrid HD video
+  const inviteVideo = document.getElementById('inviteVideo');
+  const putarStageEl = document.getElementById('putarStage');
+  let rawitPhone = null;
+
+  if(inviteVideo){
+    inviteVideo.loop = true;
+    inviteVideo.addEventListener('ended', ()=>{
+      inviteVideo.currentTime = 0;
+      inviteVideo.play().catch(()=>{});
+    });
+    inviteVideo.play().catch(()=>{});
+  }
+
+  if(window.RawitPhone3D && putarStageEl){
+    RawitPhone3D.mount(putarStageEl, inviteVideo, { initRotX: -0.05, initRotY: -0.22 })
+      .then(ctrl => { rawitPhone = ctrl; })
+      .catch(err => console.error('RawitPhone3D error:', err));
+  }
+
+  const muteBtn = document.getElementById('vidMuteBtn');
+  if(muteBtn && inviteVideo){
+    function setMuted(isMuted){
+      inviteVideo.muted = isMuted;
+      muteBtn.textContent = isMuted ? 'Suara: Off' : 'Suara: On';
+      muteBtn.classList.toggle('on', !isMuted);
+      if(!isMuted) inviteVideo.play().catch(()=>{});
+    }
+    muteBtn.addEventListener('click', ()=>{
+      setMuted(!inviteVideo.muted);
+    });
+    // Auto-mute when user leaves the #putar section (e.g. scrolls to Layanan Kami)
+    const putarSection = document.getElementById('putar');
+    if(putarSection && 'IntersectionObserver' in window){
+      const audioIO = new IntersectionObserver(es=>{
+        if(!es[0].isIntersecting && !inviteVideo.muted){
+          setMuted(true);
+        }
+      }, {threshold: 0.08});
+      audioIO.observe(putarSection);
+    }
+  }
+
+  const heroRange = document.getElementById('heroRange');
+  const sorotLabel = document.getElementById('sorotLabel');
+  const heroTicks = Array.from(document.querySelectorAll('#heroTicks i'));
+  heroRange.addEventListener('input', ()=>{
+    const v = heroRange.value / 100;
+    if(heroV) heroV.setOpen(v);
+    sorotLabel.textContent = 'Layar Laptop · ' + heroRange.value + '%';
+    const onCount = Math.max(1, Math.round(v * heroTicks.length));
+    heroTicks.forEach((t,i)=>t.classList.toggle('on', i < onCount));
+  });
+
+  const words = Array.from(document.querySelectorAll('#kataText span'));
+  const kataEl = document.getElementById('tentang');
+  const putarEl = document.getElementById('putar');
+  const steps = Array.from(document.querySelectorAll('#langkahList li'));
+  const langkahProg = document.getElementById('langkahProg');
+  let putarStep = 0;
+  let maxStepReached = 0;
+  let putarReleased = false;
+
+  function releasePutarPin(){
+    if(putarReleased) return;
+    const pr = putarEl.getBoundingClientRect();
+    // Only collapse once the user has scrolled past the pinned region
+    if(pr.bottom <= innerHeight + 4){
+      const oldH = putarEl.offsetHeight;
+      putarReleased = true;
+      putarEl.classList.add('selesai');
+      steps.forEach(s=>{ s.classList.add('terbuka'); });
+      const newH = putarEl.offsetHeight;
+      const diff = oldH - newH;
+      if(diff > 0){
+        // Compensate scrollY so viewport position does NOT jump at all
+        scrollTo({ top: Math.max(0, scrollY - diff), behavior: 'instant' });
+      }
+    }
+  }
+
+  function setActiveStep(idx, movePhone){
+    if(idx === putarStep && !movePhone) return;
+    putarStep = idx;
+    if(idx > maxStepReached) maxStepReached = idx;
+    steps.forEach((s,i)=>{
+      // Once revealed scrolling down (1 -> 2 -> 3), keep cards visible when scrolling back up
+      s.classList.toggle('terbuka', i <= maxStepReached);
+      s.classList.toggle('aktif', i === idx);
+    });
+    if(langkahProg){
+      langkahProg.style.transform = `translateX(${idx * 100}%)`;
+    }
+    if(movePhone && rawitPhone){
+      if(idx === 0) rawitPhone.setView(-4, 0, 420);
+      else if(idx === 1) rawitPhone.setView(-5, -18, 415);
+      else if(idx === 2) rawitPhone.setView(-3, 18, 415);
+    }
+  }
+
+  steps.forEach((li,i)=>li.addEventListener('click', ()=>setActiveStep(i, true)));
+  let lastScrollPhoneUpdate = -1;
+  let scrollTicking = false;
+  let lastLit = -1;
+
+  function updateScroll(){
+    scrollTicking = false;
+    const y = scrollY;
+    kop.classList.toggle('padat', y > 24);
+    kop.classList.toggle('sembunyi', y > lastY && y > 180);
+    lastY = y;
+
+    const kr = kataEl.getBoundingClientRect();
+    if(kr.bottom > -120 && kr.top < innerHeight + 120){
+      const prog = Math.min(1, Math.max(0, (innerHeight * 0.85 - kr.top) / (kr.height * 0.72 + innerHeight * 0.25)));
+      const lit = Math.floor(prog * words.length);
+      if(lit !== lastLit){
+        lastLit = lit;
+        for(let i = 0; i < words.length; i++){
+          words[i].classList.toggle('nyala', i <= lit);
+        }
+      }
+    }
+
+    const pr = putarEl.getBoundingClientRect();
+    if(!putarReleased && pr.top < innerHeight && pr.bottom > 0){
+      const span = Math.max(1, pr.height - innerHeight);
+      const pp = Math.min(1, Math.max(0, -pr.top / span));
+      const nextStep = pp < 0.34 ? 0 : pp < 0.68 ? 1 : 2;
+      if(nextStep !== putarStep) setActiveStep(nextStep, false);
+      if(rawitPhone){
+        const ry = -18 + pp * 36;
+        const rx = -5 + Math.sin(pp * Math.PI) * 5;
+        if(Math.abs(ry - lastScrollPhoneUpdate) > 0.35){
+          lastScrollPhoneUpdate = ry;
+          rawitPhone.setView(rx, ry, 420);
+        }
+      }
+    }
+    if(!putarReleased && maxStepReached >= 2){
+      releasePutarPin();
+    }
+
+    // Mobile scroll-driven horizontal glide for Layanan Kami & Katalog Proyek
+    const zoomTrack = document.getElementById('zoomPanel');
+    const hasilTrack = document.getElementById('hasilTrack');
+    if(innerWidth <= 960){
+      const layananEl = document.getElementById('layanan');
+      if(layananEl && zoomTrack){
+        const lr = layananEl.getBoundingClientRect();
+        const lSpan = Math.max(1, lr.height - innerHeight);
+        const lp = Math.min(1, Math.max(0, -lr.top / lSpan));
+        const lMax = Math.max(0, zoomTrack.scrollWidth - zoomTrack.parentElement.clientWidth);
+        zoomTrack.style.transform = `translate3d(${-lp * lMax}px,0,0)`;
+      }
+      const hasilEl = document.getElementById('hasil');
+      if(hasilEl && hasilTrack){
+        const hr = hasilEl.getBoundingClientRect();
+        const hSpan = Math.max(1, hr.height - innerHeight);
+        const hp = Math.min(1, Math.max(0, -hr.top / hSpan));
+        const hMax = Math.max(0, hasilTrack.scrollWidth - hasilTrack.parentElement.clientWidth);
+        hasilTrack.style.transform = `translate3d(${-hp * hMax}px,0,0)`;
+        const idx = Math.min(5, Math.max(1, Math.round(hp * 4) + 1));
+        const hc = document.getElementById('hasilCount');
+        const hprog = document.getElementById('hasilProg');
+        if(hc) hc.textContent = `0${idx} / 05`;
+        if(hprog) hprog.style.transform = `translateX(${(hp * 400)}%)`;
+      }
+    } else {
+      if(zoomTrack) zoomTrack.style.transform = '';
+      if(hasilTrack) hasilTrack.style.transform = '';
+    }
+  }
+  function onScroll(){
+    if(!scrollTicking){
+      scrollTicking = true;
+      requestAnimationFrame(updateScroll);
+    }
+  }
+
+  // Animated count-up + staggered segment bars for Stats (.angka)
+  const statsGrid = document.getElementById('statsGrid');
+  if(statsGrid && 'IntersectionObserver' in window){
+    let statsAnimated = false;
+    const statsIO = new IntersectionObserver(es=>{
+      if(statsAnimated || !es.some(en=>en.isIntersecting)) return;
+      statsAnimated = true;
+      statsGrid.querySelectorAll('[data-count]').forEach(card=>{
+        const target = parseInt(card.dataset.count, 10);
+        const suffix = card.dataset.suffix || '';
+        const dd = card.querySelector('dd');
+        const t0 = performance.now();
+        const dur = 1200;
+        (function tick(now){
+          const p = Math.min(1, (now - t0) / dur);
+          const ease = 1 - Math.pow(1 - p, 3);
+          dd.textContent = Math.round(target * ease) + suffix;
+          if(p < 1) requestAnimationFrame(tick);
+        })(t0);
+        card.querySelectorAll('.deret i.on').forEach((bar, idx)=>{
+          setTimeout(()=>bar.classList.add('lit'), 120 + idx * 85);
+        });
+      });
+      statsIO.disconnect();
+    }, {threshold: 0.25});
+    statsIO.observe(statsGrid);
+  }
+  // Mobile dock active state & swipe-to-rotate phone cards
+  const dockLinks = Array.from(document.querySelectorAll('.mobile-dock a[data-dock]'));
+  const langkahOl = document.getElementById('langkahList');
+  if(langkahOl){
+    let swipeTimer = null;
+    langkahOl.addEventListener('scroll', ()=>{
+      if(innerWidth > 960) return;
+      clearTimeout(swipeTimer);
+      swipeTimer = setTimeout(()=>{
+        const center = langkahOl.scrollLeft + langkahOl.clientWidth / 2;
+        let best = 0, bestDist = Infinity;
+        steps.forEach((li, i)=>{
+          const c = li.offsetLeft + li.offsetWidth / 2;
+          const d = Math.abs(center - c);
+          if(d < bestDist){ bestDist = d; best = i; }
+        });
+        setActiveStep(best, true);
+      }, 80);
+    }, {passive:true});
+  }
+  if(dockLinks.length && 'IntersectionObserver' in window){
+    const dockIO = new IntersectionObserver(es=>{
+      es.forEach(en=>{
+        if(en.isIntersecting){
+          const id = en.target.id;
+          dockLinks.forEach(a=>a.classList.toggle('aktif', a.dataset.dock === id));
+        }
+      });
+    }, {rootMargin:'-35% 0px -55% 0px'});
+    ['atas','layanan','hasil'].forEach(id=>{
+      const el = document.getElementById(id);
+      if(el) dockIO.observe(el);
+    });
+  }
+
+  addEventListener('scroll', onScroll, {passive:true});
+  updateScroll();
+})();
+</script>
+</body>
+</html>

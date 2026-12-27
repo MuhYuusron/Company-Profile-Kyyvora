@@ -1,0 +1,8 @@
+# Ignore unused duplicate video at root (used copy is in assets/undangan-demo.mp4)
+/undangan-demo.mp4
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
