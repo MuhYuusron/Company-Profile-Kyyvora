@@ -75,7 +75,7 @@ Kemudian buka `http://localhost:8000` di browser.
   - Ulang Tahun: https://kyyvora.unweb.id/tema-undangan/?category=ulang-tahun
   - Khitan: https://kyyvora.unweb.id/tema-undangan/?category=khitan
   - Aqiqah: https://kyyvora.unweb.id/tema-undangan/?category=aqiqah
-- **WhatsApp**: [+62 858-9363-8145](https://wa.me/6285893638145)
+- **WhatsApp**: [+62 895-0460-8229](https://wa.me/6289504608229)
 - **Instagram**: [@kyyymuhh](https://instagram.com/kyyymuhh)
 - **Email**: muhammadyuusronn@gmail.com
 - **Lokasi**: Bekasi, Indonesia
