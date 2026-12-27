@@ -840,14 +840,21 @@ button{background:none;border:0;padding:0;cursor:pointer;text-align:left}
   .muka-aksi .tombol{min-height:48px;padding:0 88px 0 22px;font-size:.9375rem;background-size:80px 100%,auto,auto}
   .muka-aksi .tombol::before{background-size:80px 100%,auto,auto}
 
-  /* Swipeable horizontal stats strip */
+  /* Theme-aware horizontal stats cards with automatic scroll-linked glide */
   .angka{
-    display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,78%);grid-template-columns:none;
-    gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;
-    padding-bottom:10px;margin-top:36px;scrollbar-width:none;
+    display:grid;grid-auto-flow:column;grid-auto-columns:minmax(228px,76%);grid-template-columns:none;
+    gap:14px;overflow:visible;padding-bottom:10px;margin-top:36px;
+    will-change:transform;transition:transform .08s linear;
   }
-  .angka::-webkit-scrollbar{display:none}
-  .angka>div{scroll-snap-align:start;padding:18px;border:1px solid var(--garis);border-top:2px solid var(--merah-kecil);border-radius:6px;background:#121114}
+  .angka>div{
+    padding:20px;border:1px solid var(--garis);border-top:3px solid var(--merah-kecil);
+    border-radius:8px;background:var(--arang);color:var(--putih);
+    box-shadow:0 12px 28px -18px rgb(0 0 0 / .28);
+  }
+  .angka dd{color:var(--putih)}
+  .angka dt{color:var(--t2)}
+  .angka .deret i{background:var(--l17)}
+  .angka .deret i.lit{background:var(--merah-kecil)}
 
   /* Nara Saku-8 sticky scroll-linked 3D phone animation on mobile — FULL unclipped phone */
   .putar{height:210svh}
@@ -1489,10 +1496,18 @@ button{background:none;border:0;padding:0;cursor:pointer;text-align:left}
       releasePutarPin();
     }
 
-    // Mobile scroll-driven horizontal glide for Layanan Kami & Katalog Proyek
+    // Mobile scroll-driven horizontal glide for Stats, Layanan Kami & Katalog Proyek
+    const statsEl = document.getElementById('statsGrid');
     const zoomTrack = document.getElementById('zoomPanel');
     const hasilTrack = document.getElementById('hasilTrack');
     if(innerWidth <= 960){
+      if(statsEl && kataEl){
+        const sr = kataEl.getBoundingClientRect();
+        const sSpan = Math.max(1, sr.height + innerHeight * 0.35);
+        const sp = Math.min(1, Math.max(0, (innerHeight * 0.85 - sr.top) / sSpan));
+        const sMax = Math.max(0, statsEl.scrollWidth - statsEl.parentElement.clientWidth + 40);
+        statsEl.style.transform = `translate3d(${-sp * sMax}px,0,0)`;
+      }
       const layananEl = document.getElementById('layanan');
       if(layananEl && zoomTrack){
         const lr = layananEl.getBoundingClientRect();
@@ -1515,6 +1530,7 @@ button{background:none;border:0;padding:0;cursor:pointer;text-align:left}
         if(hprog) hprog.style.transform = `translateX(${(hp * 400)}%)`;
       }
     } else {
+      if(statsEl) statsEl.style.transform = '';
       if(zoomTrack) zoomTrack.style.transform = '';
       if(hasilTrack) hasilTrack.style.transform = '';
     }
